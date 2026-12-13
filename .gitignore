@@ -1,0 +1,17 @@
+node_modules/
+.next/
+out/
+build/
+data/*.db
+data/*.db-shm
+data/*.db-wal
+.env*
+!.env.example
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+__pycache__/
+*.pyc
+.mlai/
+cache/
+data/checkpoints/
