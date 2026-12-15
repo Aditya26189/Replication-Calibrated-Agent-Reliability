@@ -1,0 +1,7 @@
+policy_id,label,executions_per_candidate,coverage,abstention_rate,shortlist_rate_among_automated,held_out_reference_agreement,reference_evaluable_units,repeat_disagreement_rate,repeat_compared_candidates,automate_to_abstention_rate,total_executions_consumed,executions_per_automated_decision,pareto_efficient
+single_call_order_a,"Single call, Order A",1,1.000000,0.000000,0.475000,0.750000,80,0.400000,40,0.000000,80,1.000000,true
+same_order_majority_5_a,Same-order majority (5 runs A),5,1.000000,0.000000,0.487500,0.912500,80,0.125000,40,0.000000,400,5.000000,true
+dual_order_majority_3x2,Dual-order majority (3 A + 3 B),6,0.800000,0.200000,0.515625,0.921875,64,0.074074,27,0.250000,480,7.500000,true
+dual_order_unanimous_3x2,Dual-order unanimous (3 A + 3 B),6,0.350000,0.650000,0.571429,1.000000,28,0.000000,11,0.150000,480,17.142857,true
+dual_order_gate_5x2_k4,"Dual-order k-of-n gate (5 A + 5 B, 4 of 5)",10,0.600000,0.400000,0.520833,1.000000,48,0.000000,17,0.350000,800,16.666667,true
+dual_order_unanimous_3x2_structural,Dual-order unanimous + structural trace check (3 A + 3 B),6,0.350000,0.650000,0.571429,1.000000,28,0.000000,11,0.150000,480,17.142857,true
