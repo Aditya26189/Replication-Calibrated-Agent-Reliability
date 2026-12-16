@@ -749,6 +749,7 @@ def main():
     args = parser.parse_args()
     snap_path = Path(args.snapshot)
     out_dir = Path(args.out)
+    (out_dir / "figures").mkdir(parents=True, exist_ok=True)
 
     raw = snap_path.read_bytes()
     snapshot = json.loads(raw)
