@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it as below."
+title: "Reliability Lab: Replication-Calibrated Agent Reliability"
+type: software
+authors:
+  - name: Aditya
+    email: Aditya26189@users.noreply.github.com
+repository-code: "https://github.com/Aditya26189/Replication-Calibrated-Agent-Reliability"
+url: "https://github.com/Aditya26189/Replication-Calibrated-Agent-Reliability"
+abstract: >-
+  Exploratory reliability study of a non-deterministic shortlisting agent across
+  8,000 live runs in two independent waves, with an application, frozen data
+  snapshot, and independent offline analyses. Author contact derived from the
+  repository commit history; no affiliation or ORCID is available.
+keywords:
+  - agent reliability
+  - replication
+  - measurement
+  - shortlisting
+date-released: 2026-12-17
