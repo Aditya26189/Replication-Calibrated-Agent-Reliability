@@ -1,0 +1,30 @@
+policy_id,label,family,executions,coverage,contradictory_automated,conditional_contradiction,automation_instability,full_disagreement,repeated_coverage,reference_agreement,reference_evaluable,reference_matches,both_automated,tuned_threshold,tuned_coverage_rep1
+maj_a10,"Majority, 10 x Order A",same,10,0.900000,0.025000,0.031250,0.200000,0.225000,0.800000,0.930556,72,67,32,,
+maj_b10,"Majority, 10 x Order B",same,10,0.925000,0.075000,0.088235,0.150000,0.225000,0.850000,0.945946,74,70,34,,
+bal_maj_5a5b,"Pooled majority, 5 A + 5 B",balanced,10,0.900000,0.075000,0.088235,0.100000,0.175000,0.850000,0.944444,72,68,34,,
+sel_a10_080,"Selective same-order, 10 x A, >=80% majority",same_selective,10,0.587500,0.000000,0.000000,0.325000,0.325000,0.425000,1.000000,47,47,17,,
+sel_5a5b_080,"Selective pooled, 5 A + 5 B, >=80% majority",balanced_selective,10,0.637500,0.000000,0.000000,0.375000,0.375000,0.450000,1.000000,51,51,18,,
+cons_5a5b,"Separate-order consensus, 5 A + 5 B",consensus,10,0.837500,0.025000,0.032258,0.125000,0.150000,0.775000,0.970149,67,65,31,,
+gate_5a5b_k4,"Dual-order 4-of-5 gate, 5 A + 5 B",gate,10,0.600000,0.000000,0.000000,0.350000,0.350000,0.425000,1.000000,48,48,17,,
+maj_a4,"Majority, 4 x Order A",same,4,0.825000,0.100000,0.133333,0.150000,0.250000,0.750000,0.909091,66,60,30,,
+maj_a2,"Majority, 2 x Order A",same,2,0.687500,0.125000,0.238095,0.325000,0.450000,0.525000,0.836364,55,46,21,,
+maj_a6,"Majority, 6 x Order A",same,6,0.925000,0.100000,0.114286,0.100000,0.200000,0.875000,0.918919,74,68,35,,
+bal_maj_2a2b,"Pooled majority, 2 A + 2 B",balanced,4,0.762500,0.075000,0.130435,0.375000,0.450000,0.575000,0.901639,61,55,23,,
+bal_maj_3a3b,"Pooled majority, 3 A + 3 B",balanced,6,0.862500,0.050000,0.068966,0.275000,0.325000,0.725000,0.913043,69,63,29,,
+bal_maj_10a10b,"Pooled majority, 10 A + 10 B",balanced,20,0.950000,0.050000,0.055556,0.100000,0.150000,0.900000,0.934211,76,71,36,,
+sel_a20_080,"Selective same-order, 20 x A, >=80% majority",same_selective,20,0.512500,0.000000,0.000000,0.175000,0.175000,0.425000,0.975610,41,40,17,,
+maj_a20,"Majority, 20 x Order A",same,20,0.987500,0.050000,0.051282,0.025000,0.075000,0.975000,0.924051,79,73,39,,
+single_a,"Single call, Order A",same,1,1.000000,0.400000,0.400000,0.000000,0.400000,1.000000,0.750000,80,60,40,,
+rand_abstain_060,Random abstention ~60% + single call,random,1,0.600000,0.250000,0.416667,0.000000,0.250000,0.600000,0.708333,48,34,24,,
+rand_abstain_050,Random abstention ~50% + single call,random,1,0.525000,0.225000,0.428571,0.000000,0.225000,0.525000,0.690476,42,29,21,,
+stable_roster_single,Fixed stable roster + single call,roster,1,0.275000,0.000000,0.000000,0.000000,0.000000,0.275000,1.000000,22,22,11,,
+sel_5a5b_thr100_cov35,sel_5a5b tuned thr=1.0 (discovery target 35%),matched_coverage,10,0.250000,0.000000,0.000000,0.150000,0.150000,0.175000,1.000000,20,20,7,1.000000,0.300000
+sel_5a5b_thr90_cov50,sel_5a5b tuned thr=0.9 (discovery target 50%),matched_coverage,10,0.412500,0.000000,0.000000,0.225000,0.225000,0.300000,1.000000,33,33,12,0.900000,0.450000
+sel_5a5b_thr90_cov60,sel_5a5b tuned thr=0.9 (discovery target 60%),matched_coverage,10,0.412500,0.000000,0.000000,0.225000,0.225000,0.300000,1.000000,33,33,12,0.900000,0.450000
+sel_5a5b_thr80_cov70,sel_5a5b tuned thr=0.8 (discovery target 70%),matched_coverage,10,0.537500,0.000000,0.000000,0.225000,0.225000,0.425000,1.000000,43,43,17,0.800000,0.750000
+sel_5a5b_thr70_cov85,sel_5a5b tuned thr=0.7 (discovery target 85%),matched_coverage,10,0.787500,0.025000,0.033333,0.075000,0.100000,0.750000,0.984127,63,62,30,0.700000,0.875000
+sel_a10_thr90_cov35,sel_a10 tuned thr=0.9 (discovery target 35%),matched_coverage,10,0.412500,0.000000,0.000000,0.125000,0.125000,0.350000,1.000000,33,33,14,0.900000,0.475000
+sel_a10_thr90_cov50,sel_a10 tuned thr=0.9 (discovery target 50%),matched_coverage,10,0.412500,0.000000,0.000000,0.125000,0.125000,0.350000,1.000000,33,33,14,0.900000,0.475000
+sel_a10_thr80_cov60,sel_a10 tuned thr=0.8 (discovery target 60%),matched_coverage,10,0.587500,0.000000,0.000000,0.225000,0.225000,0.475000,1.000000,47,47,19,0.800000,0.675000
+sel_a10_thr80_cov70,sel_a10 tuned thr=0.8 (discovery target 70%),matched_coverage,10,0.587500,0.000000,0.000000,0.225000,0.225000,0.475000,1.000000,47,47,19,0.800000,0.675000
+sel_a10_thr50_cov85,sel_a10 tuned thr=0.5 (discovery target 85%),matched_coverage,10,0.937500,0.050000,0.055556,0.075000,0.125000,0.900000,0.960000,75,72,36,0.500000,0.875000

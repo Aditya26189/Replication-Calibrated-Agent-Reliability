@@ -1,0 +1,48 @@
+{
+  "metrics_ours": {
+    "outcome_consistency_plugin_discovery": 0.42146,
+    "outcome_consistency_unbiased_discovery": 0.40965306122448986,
+    "outcome_consistency_cross_wave": 0.42140000000000005,
+    "mean_instability_order_a_discovery": 0.21449999999999997,
+    "trajectory_jsd_bits_within": 0.044941123196568934,
+    "trajectory_norm_lev_within": 0.08320000000000083
+  },
+  "sources": [
+    {
+      "title": "Towards a Science of AI Agent Reliability (Rabanser et al., ICML 2026)",
+      "url": "https://arxiv.org/html/2602.16666",
+      "metric": "Outcome consistency C=(2p-1)^2 per task; trajectory and resource consistency",
+      "verification": "NOT independently verified: arxiv.org and proceedings.mlr.press are outside this workspace's network allowlist; definition adapted from the task brief, numbers not compared.",
+      "comparison": "adapted (binary shortlist decision as outcome; agent tasks differ)"
+    },
+    {
+      "title": "Consistency as a Testable Property (Raj et al.)",
+      "url": "https://arxiv.org/abs/2605.10516",
+      "metric": "Output-level U-statistics; kernel/MMD trajectory consistency",
+      "verification": "NOT independently verified (network allowlist); U-statistic analogue of the unbiased consistency estimator implemented; MMD not implemented (action schema too coarse).",
+      "comparison": "adapted"
+    },
+    {
+      "title": "On Randomness in Agentic Evals (Bjarnason et al.)",
+      "url": "https://arxiv.org/abs/2602.07150",
+      "metric": "Repeated-run evaluation variance; power-analysis guidance",
+      "verification": "NOT independently verified (network allowlist); our sample-budget error and sufficiency rows address the same question.",
+      "comparison": "contextual"
+    },
+    {
+      "title": "Selective Classification for Deep Neural Networks (Geifman & El-Yaniv)",
+      "url": "https://arxiv.org/abs/1705.08500",
+      "metric": "Risk-coverage trade-off; selective prediction",
+      "verification": "NOT independently verified (network allowlist); our coverage/agreement frontier follows the same selective-classification shape but measures consistency agreement, not accuracy risk (no ground truth).",
+      "comparison": "contextual"
+    },
+    {
+      "title": "Resume-screening decision-basis audit (lead)",
+      "url": "https://arxiv.org/abs/2612.17139",
+      "metric": "unknown",
+      "verification": "NOT verified; treated as an unverified lead per the brief; not reproduced.",
+      "comparison": "not compared"
+    }
+  ],
+  "limitations": "All sources were unreachable from this workspace (allowlist blocks arxiv.org, proceedings.mlr.press, hal.cs.princeton.edu). Comparisons are definitional adaptations from the task brief; no published numerical value is quoted as verified."
+}

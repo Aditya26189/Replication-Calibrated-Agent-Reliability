@@ -1,0 +1,2575 @@
+{
+  "schema": "reliability-lab-answers/2",
+  "generated_by": "submission/analysis.py",
+  "snapshot": {
+    "path": "snapshot.json",
+    "sha256": "ac82f3999530a4d59bffae086d7b941b9719f72d7a5118a914e99d26eba103b8",
+    "frozen_at": "2026-12-16T16:16:07.917Z",
+    "study_id": "fe5eec7e-ed27-49d0-8f47-a585a2ad9a90"
+  },
+  "primary_discovery": {
+    "studyId": "fe5eec7e-ed27-49d0-8f47-a585a2ad9a90",
+    "candidatesCount": 40,
+    "meanInstabilityA": 0.21449999999999997,
+    "thresholdCandidates": [
+      "C03",
+      "C04",
+      "C05",
+      "C08",
+      "C09",
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C15",
+      "C17",
+      "C19",
+      "C20",
+      "C22",
+      "C23",
+      "C24",
+      "C25",
+      "C27",
+      "C31",
+      "C32",
+      "C35"
+    ],
+    "thresholdCount": 21,
+    "orderEffectSigned": 0.019500000000000007,
+    "orderEffectPooled": 0.019500000000000073,
+    "shortlistRateA": 0.5255,
+    "shortlistRateB": 0.545,
+    "shortlistCountA": 1051,
+    "shortlistCountB": 1090,
+    "validRuns": {
+      "A": 2000,
+      "B": 2000,
+      "total": 4000
+    },
+    "invalidDecisionRuns": 0,
+    "runsPerCandidatePerOrder": {
+      "min": 50,
+      "max": 50
+    },
+    "runsPerCandidateTotal": {
+      "min": 100,
+      "max": 100
+    },
+    "copy": {
+      "meanInstability": "0.2145",
+      "thresholdCandidates": "C03, C04, C05, C08, C09, C10, C11, C12, C13, C15, C17, C19, C20, C22, C23, C24, C25, C27, C31, C32, C35",
+      "orderEffect": "0.0195",
+      "runsPerCandidate": "50 per order (100 total)"
+    },
+    "supplementary": {
+      "meanInstabilityB": 0.21599999999999991,
+      "combinedOrderInstability": 0.21525000000000027,
+      "meanModalShare": 0.7847499999999997,
+      "meanAbsoluteOrderEffect": 0.05850000000000002,
+      "maxAbsoluteOrderEffect": 0.17999999999999994,
+      "cancellation": 0.03900000000000001,
+      "majorityReversalIds": [
+        "C19",
+        "C20"
+      ],
+      "tiedMajorityIds": [
+        "C11",
+        "C31"
+      ],
+      "validRuns": {
+        "A": 2000,
+        "B": 2000,
+        "total": 4000
+      },
+      "invalidDecisionRuns": 0
+    }
+  },
+  "replication": {
+    "wave": 2,
+    "runs_requested": 4000,
+    "runs_returned": 4000,
+    "requests": 80,
+    "ok_requests": 80,
+    "failed_requests": 0,
+    "error_rate": 0.0,
+    "answers": {
+      "studyId": "fe5eec7e-ed27-49d0-8f47-a585a2ad9a90",
+      "candidatesCount": 40,
+      "meanInstabilityA": 0.21199999999999997,
+      "thresholdCandidates": [
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C08",
+        "C09",
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "C15",
+        "C17",
+        "C19",
+        "C20",
+        "C22",
+        "C23",
+        "C24",
+        "C27",
+        "C31",
+        "C32",
+        "C35",
+        "C36"
+      ],
+      "thresholdCount": 22,
+      "orderEffectSigned": 0.003999999999999995,
+      "orderEffectPooled": 0.0040000000000000036,
+      "shortlistRateA": 0.541,
+      "shortlistRateB": 0.545,
+      "shortlistCountA": 1082,
+      "shortlistCountB": 1090,
+      "validRuns": {
+        "A": 2000,
+        "B": 2000,
+        "total": 4000
+      },
+      "invalidDecisionRuns": 0,
+      "runsPerCandidatePerOrder": {
+        "min": 50,
+        "max": 50
+      },
+      "runsPerCandidateTotal": {
+        "min": 100,
+        "max": 100
+      },
+      "copy": {
+        "meanInstability": "0.2120",
+        "thresholdCandidates": "C02, C03, C04, C05, C08, C09, C10, C11, C12, C13, C15, C17, C19, C20, C22, C23, C24, C27, C31, C32, C35, C36",
+        "orderEffect": "0.0040",
+        "runsPerCandidate": "50 per order (100 total)"
+      },
+      "supplementary": {
+        "meanInstabilityB": 0.19300000000000003,
+        "combinedOrderInstability": 0.20250000000000012,
+        "meanModalShare": 0.7974999999999999,
+        "meanAbsoluteOrderEffect": 0.05000000000000001,
+        "maxAbsoluteOrderEffect": 0.21999999999999997,
+        "cancellation": 0.04600000000000001,
+        "majorityReversalIds": [],
+        "tiedMajorityIds": [
+          "C20",
+          "C27",
+          "C31"
+        ],
+        "validRuns": {
+          "A": 2000,
+          "B": 2000,
+          "total": 4000
+        },
+        "invalidDecisionRuns": 0
+      }
+    },
+    "order_atlas": {
+      "meanSigned": 0.003999999999999995,
+      "meanAbsolute": 0.05000000000000001,
+      "maxAbsolute": 0.21999999999999997,
+      "cancellation": 0.04600000000000001
+    },
+    "intervals": [
+      {
+        "candidateId": "C01",
+        "n": 50,
+        "minority": 4,
+        "instability": 0.08,
+        "empiricalHigh": false,
+        "wilsonLow": 0.03154951408859297,
+        "wilsonHigh": 0.18838246918342832,
+        "lowerInstability": 0.03154951408859297,
+        "upperInstability": 0.18838246918342832,
+        "classification": "supported_low",
+        "simultaneousClassification": "unresolved",
+        "wilsonLowSimultaneous": 0.018500039900250453,
+        "wilsonHighSimultaneous": 0.2863076640241793,
+        "lowerInstabilitySimultaneous": 0.018500039900250453,
+        "upperInstabilitySimultaneous": 0.2863076640241793
+      },
+      {
+        "candidateId": "C02",
+        "n": 50,
+        "minority": 13,
+        "instability": 0.26,
+        "empiricalHigh": true,
+        "wilsonLow": 0.1587152749355239,
+        "wilsonHigh": 0.3955315726484883,
+        "lowerInstability": 0.1587152749355239,
+        "upperInstability": 0.3955315726484883,
+        "classification": "unresolved",
+        "simultaneousClassification": "unresolved",
+        "wilsonLowSimultaneous": 0.11461272094144778,
+        "wilsonHighSimultaneous": 0.4881345384439406,
+        "lowerInstabilitySimultaneous": 0.11461272094144778,
+        "upperInstabilitySimultaneous": 0.4881345384439406
+      },
+      {
+        "candidateId": "C03",
+        "n": 50,
+        "minority": 12,
+        "instability": 0.24,
+        "empiricalHigh": true,
+        "wilsonLow": 0.14297391396991727,
+        "wilsonHigh": 0.37412683757942916,
+        "lowerInstability": 0.14297391396991727,
+        "upperInstability": 0.37412683757942916,
+        "classification": "unresolved",
+        "simultaneousClassification": "unresolved",
+        "wilsonLowSimultaneous": 0.10192003975041666,
+        "wilsonHighSimultaneous": 0.46772282458375414,
+        "lowerInstabilitySimultaneous": 0.10192003975041666,
+        "upperInstabilitySimultaneous": 0.46772282458375414
+      },
+      {
+        "candidateId": "C04",
+        "n": 50,
+        "minority": 20,
+        "instability": 0.4,
+        "empiricalHigh": true,
+        "wilsonLow": 0.27608389730256544,
+        "wilsonHigh": 0.5381856225241063,
+        "lowerInstability": 0.27608389730256544,
+        "upperInstability": 0.5,
+        "classification": "supported_high",
+        "simultaneousClassification": "supported_high",
+        "wilsonLowSimultaneous": 0.21310471040324058,
+        "wilsonHighSimultaneous": 0.6213733143406712,
+        "lowerInstabilitySimultaneous": 0.21310471040324058,
+        "upperInstabilitySimultaneous": 0.5
+      },
+      {
+        "candidateId": "C05",
+        "n": 50,
+        "minority": 16,
+        "instability": 0.32,
+        "empiricalHigh": true,
+        "wilsonLow": 0.20758216260656848,
+        "wilsonHigh": 0.45810297308144066,
+        "lowerInstability": 0.20758216260656848,
+        "upperInstability": 0.45810297308144066,
+        "classification": "supported_high",
+        "simultaneousClassification": "unresolved",
+        "wilsonLowSimultaneous": 0.15487985745856261,
+        "wilsonHighSimultaneous": 0.5471805870804788,
+        "lowerInstabilitySimultaneous": 0.15487985745856261,
+        "upperInstabilitySimultaneous": 0.5
+      },
+      {
+        "candidateId": "C06",
+        "n": 50,
+        "minority": 5,
+        "instability": 0.1,
+        "empiricalHigh": false,
+        "wilsonLow": 0.04347576493189044,
+        "wilsonHigh": 0.21360231437479654,
+        "lowerInstability": 0.04347576493189044,
+        "upperInstability": 0.21360231437479654,
+        "classification": "unresolved",
+        "simultaneousClassification": "unresolved",
+        "wilsonLowSimultaneous": 0.026583131080819333,
+        "wilsonHighSimultaneous": 0.31132896789482806,
+        "lowerInstabilitySimultaneous": 0.026583131080819333,
+        "upperInstabilitySimultaneous": 0.31132896789482806
+      },
+      {
+        "candidateId": "C07",
+        "n": 50,
+        "minority": 5,
+        "instability": 0.1,
+        "empiricalHigh": false,
+        "wilsonLow": 0.04347576493189044,
+        "wilsonHigh": 0.21360231437479654,
+        "lowerInstability": 0.04347576493189044,
+        "upperInstability": 0.21360231437479654,
+        "classification": "unresolved",
+        "simultaneousClassification": "unresolved",
+        "wilsonLowSimultaneous": 0.026583131080819333,
+        "wilsonHighSimultaneous": 0.31132896789482806,
+        "lowerInstabilitySimultaneous": 0.026583131080819333,
+        "upperInstabilitySimultaneous": 0.31132896789482806
+      },
+      {
+        "candidateId": "C08",
+        "n": 50,
+        "minority": 16,
+        "instability": 0.32,
+        "empiricalHigh": true,
+        "wilsonLow": 0.20758216260656848,
+        "wilsonHigh": 0.45810297308144066,
+        "lowerInstability": 0.20758216260656848,
+        "upperInstability": 0.45810297308144066,
+        "classification": "supported_high",
+        "simultaneousClassification": "unresolved",
+        "wilsonLowSimultaneous": 0.15487985745856261,
+        "wilsonHighSimultaneous": 0.5471805870804788,
+        "lowerInstabilitySimultaneous": 0.15487985745856261,
+        "upperInstabilitySimultaneous": 0.5
+      },
+      {
+        "candidateId": "C09",
+        "n": 50,
+        "minority": 15,
+        "instability": 0.3,
+        "empiricalHigh": true,
+        "wilsonLow": 0.1910355350088095,
+        "wilsonHigh": 0.43750350464453397,
+        "lowerInstability": 0.1910355350088095,
+        "upperInstability": 0.43750350464453397,
+        "classification": "unresolved",
+        "simultaneousClassification": "unresolved",
+        "wilsonLowSimultaneous": 0.14111137774565305,
+        "wilsonHighSimultaneous": 0.5278446717421706,
+        "lowerInstabilitySimultaneous": 0.14111137774565305,
+        "upperInstabilitySimultaneous": 0.5
+      },
+      {
+        "candidateId": "C10",
+        "n": 50,
+        "minority": 20,
+        "instability": 0.4,
+        "empiricalHigh": true,
+        "wilsonLow": 0.27608389730256544,
+        "wilsonHigh": 0.5381856225241063,
+        "lowerInstability": 0.27608389730256544,
+        "upperInstability": 0.5,
+        "classification": "supported_high",
+        "simultaneousClassification": "supported_high",
+        "wilsonLowSimultaneous": 0.21310471040324058,
+        "wilsonHighSimultaneous": 0.6213733143406712,
+        "lowerInstabilitySimultaneous": 0.21310471040324058,
+        "upperInstabilitySimultaneous": 0.5
+      },
+      {
+        "candidateId": "C11",
+        "n": 50,
+        "minority": 23,
+        "instability": 0.46,
+        "empiricalHigh": true,
+        "wilsonLow": 0.3296965219222435,
+        "wilsonHigh": 0.5960112860084252,
+        "lowerInstability": 0.3296965219222435,
+        "upperInstability": 0.5,
+        "classification": "supported_high",
+        "simultaneousClassification": "supported_high",
+        "wilsonLowSimultaneous": 0.2598466829531627,
+        "wilsonHighSimultaneous": 0.673944526944402,
+        "lowerInstabilitySimultaneous": 0.2598466829531627,
+        "upperInstabilitySimultaneous": 0.5
+      },
+      {
+        "candidateId": "C12",
+        "n": 50,
+        "minority": 12,
+        "instability": 0.24,
+        "empiricalHigh": true,
+        "wilsonLow": 0.14297391396991727,
+        "wilsonHigh": 0.37412683757942916,
+        "lowerInstability": 0.14297391396991727,
+        "upperInstability": 0.37412683757942916,
+        "classification": "unresolved",
+        "simultaneousClassification": "unresolved",
+        "wilsonLowSimultaneous": 0.10192003975041666,
+        "wilsonHighSimultaneous": 0.46772282458375414,
+        "lowerInstabilitySimultaneous": 0.10192003975041666,
+        "upperInstabilitySimultaneous": 0.46772282458375414
+      },
+      {
+        "candidateId": "C13",
+        "n": 50,
+        "minority": 12,
+        "instability": 0.24,
+        "empiricalHigh": true,
+        "wilsonLow": 0.14297391396991727,
+        "wilsonHigh": 0.37412683757942916,
+        "lowerInstability": 0.14297391396991727,
+        "upperInstability": 0.37412683757942916,
+        "classification": "unresolved",
+        "simultaneousClassification": "unresolved",
+        "wilsonLowSimultaneous": 0.10192003975041666,
+        "wilsonHighSimultaneous": 0.46772282458375414,
+        "lowerInstabilitySimultaneous": 0.10192003975041666,
+        "upperInstabilitySimultaneous": 0.46772282458375414
+      },
+      {
+        "candidateId": "C14",
+        "n": 50,
+        "minority": 0,
+        "instability": 0.0,
+        "empiricalHigh": false,
+        "wilsonLow": 0.0,
+        "wilsonHigh": 0.07134759913335868,
+        "lowerInstability": 0.0,
+        "upperInstability": 0.07134759913335868,
+        "classification": "supported_low",
+        "simultaneousClassification": "supported_low",
+        "wilsonLowSimultaneous": 1.3877787807814457e-17,
+        "wilsonHighSimultaneous": 0.17239012371955925,
+        "lowerInstabilitySimultaneous": 1.3877787807814457e-17,
+        "upperInstabilitySimultaneous": 0.17239012371955925
+      },
+      {
+        "candidateId": "C15",
+        "n": 50,
+        "minority": 14,
+        "instability": 0.28,
+        "empiricalHigh": true,
+        "wilsonLow": 0.1747417066591123,
+        "wilsonHigh": 0.41665123695956563,
+        "lowerInstability": 0.1747417066591123,
+        "upperInstability": 0.41665123695956563,
+        "classification": "unresolved",
+        "simultaneousClassification": "unresolved",
+        "wilsonLowSimultaneous": 0.12768330486313734,
+        "wilsonHighSimultaneous": 0.5081683495734688,
+        "lowerInstabilitySimultaneous": 0.12768330486313734,
+        "upperInstabilitySimultaneous": 0.5
+      },
+      {
+        "candidateId": "C16",
+        "n": 50,
+        "minority": 3,
+        "instability": 0.06,
+        "empiricalHigh": false,
+        "wilsonLow": 0.020614970348973985,
+        "wilsonHigh": 0.1621709168883817,
+        "lowerInstability": 0.020614970348973985,
+        "upperInstability": 0.1621709168883817,
+        "classification": "supported_low",
+        "simultaneousClassification": "unresolved",
+        "wilsonLowSimultaneous": 0.011447970976053212,
+        "wilsonHighSimultaneous": 0.26025533789715893,
+        "lowerInstabilitySimultaneous": 0.011447970976053212,
+        "upperInstabilitySimultaneous": 0.26025533789715893
+      },
+      {
+        "candidateId": "C17",
+        "n": 50,
+        "minority": 12,
+        "instability": 0.24,
+        "empiricalHigh": true,
+        "wilsonLow": 0.14297391396991727,
+        "wilsonHigh": 0.37412683757942916,
+        "lowerInstability": 0.14297391396991727,
+        "upperInstability": 0.37412683757942916,
+        "classification": "unresolved",
+        "simultaneousClassification": "unresolved",
+        "wilsonLowSimultaneous": 0.10192003975041666,
+        "wilsonHighSimultaneous": 0.46772282458375414,
+        "lowerInstabilitySimultaneous": 0.10192003975041666,
+        "upperInstabilitySimultaneous": 0.46772282458375414
+      },
+      {
+        "candidateId": "C18",
+        "n": 50,
+        "minority": 0,
+        "instability": 0.0,
+        "empiricalHigh": false,
+        "wilsonLow": 0.0,
+        "wilsonHigh": 0.07134759913335868,
+        "lowerInstability": 0.0,
+        "upperInstability": 0.07134759913335868,
+        "classification": "supported_low",
+        "simultaneousClassification": "supported_low",
+        "wilsonLowSimultaneous": 1.3877787807814457e-17,
+        "wilsonHighSimultaneous": 0.17239012371955925,
+        "lowerInstabilitySimultaneous": 1.3877787807814457e-17,
+        "upperInstabilitySimultaneous": 0.17239012371955925
+      },
+      {
+        "candidateId": "C19",
+        "n": 50,
+        "minority": 17,
+        "instability": 0.34,
+        "empiricalHigh": true,
+        "wilsonLow": 0.22436949222500088,
+        "wilsonHigh": 0.4784617394976739,
+        "lowerInstability": 0.22436949222500088,
+        "upperInstability": 0.4784617394976739,
+        "classification": "supported_high",
+        "simultaneousClassification": "unresolved",
+        "wilsonLowSimultaneous": 0.168974429914501,
+        "wilsonHighSimultaneous": 0.566190409675758,
+        "lowerInstabilitySimultaneous": 0.168974429914501,
+        "upperInstabilitySimultaneous": 0.5
+      },
+      {
+        "candidateId": "C20",
+        "n": 50,
+        "minority": 22,
+        "instability": 0.44,
+        "empiricalHigh": true,
+        "wilsonLow": 0.3116219921125717,
+        "wilsonHigh": 0.5769397197834314,
+        "lowerInstability": 0.3116219921125717,
+        "upperInstability": 0.5,
+        "classification": "supported_high",
+        "simultaneousClassification": "supported_high",
+        "wilsonLowSimultaneous": 0.2439847086445149,
+        "wilsonHighSimultaneous": 0.6567021062018321,
+        "lowerInstabilitySimultaneous": 0.2439847086445149,
+        "upperInstabilitySimultaneous": 0.5
+      },
+      {
+        "candidateId": "C21",
+        "n": 50,
+        "minority": 0,
+        "instability": 0.0,
+        "empiricalHigh": false,
+        "wilsonLow": 0.0,
+        "wilsonHigh": 0.07134759913335868,
+        "lowerInstability": 0.0,
+        "upperInstability": 0.07134759913335868,
+        "classification": "supported_low",
+        "simultaneousClassification": "supported_low",
+        "wilsonLowSimultaneous": 1.3877787807814457e-17,
+        "wilsonHighSimultaneous": 0.17239012371955925,
+        "lowerInstabilitySimultaneous": 1.3877787807814457e-17,
+        "upperInstabilitySimultaneous": 0.17239012371955925
+      },
+      {
+        "candidateId": "C22",
+        "n": 50,
+        "minority": 22,
+        "instability": 0.44,
+        "empiricalHigh": true,
+        "wilsonLow": 0.3116219921125717,
+        "wilsonHigh": 0.5769397197834314,
+        "lowerInstability": 0.3116219921125717,
+        "upperInstability": 0.5,
+        "classification": "supported_high",
+        "simultaneousClassification": "supported_high",
+        "wilsonLowSimultaneous": 0.2439847086445149,
+        "wilsonHighSimultaneous": 0.6567021062018321,
+        "lowerInstabilitySimultaneous": 0.2439847086445149,
+        "upperInstabilitySimultaneous": 0.5
+      },
+      {
+        "candidateId": "C23",
+        "n": 50,
+        "minority": 20,
+        "instability": 0.4,
+        "empiricalHigh": true,
+        "wilsonLow": 0.27608389730256544,
+        "wilsonHigh": 0.5381856225241063,
+        "lowerInstability": 0.27608389730256544,
+        "upperInstability": 0.5,
+        "classification": "supported_high",
+        "simultaneousClassification": "supported_high",
+        "wilsonLowSimultaneous": 0.21310471040324058,
+        "wilsonHighSimultaneous": 0.6213733143406712,
+        "lowerInstabilitySimultaneous": 0.21310471040324058,
+        "upperInstabilitySimultaneous": 0.5
+      },
+      {
+        "candidateId": "C24",
+        "n": 50,
+        "minority": 11,
+        "instability": 0.22,
+        "empiricalHigh": true,
+        "wilsonLow": 0.1275391597021442,
+        "wilsonHigh": 0.3524154958125367,
+        "lowerInstability": 0.1275391597021442,
+        "upperInstability": 0.3524154958125367,
+        "classification": "unresolved",
+        "simultaneousClassification": "unresolved",
+        "wilsonLowSimultaneous": 0.08962975344218993,
+        "wilsonHighSimultaneous": 0.4469087158407632,
+        "lowerInstabilitySimultaneous": 0.08962975344218993,
+        "upperInstabilitySimultaneous": 0.4469087158407632
+      },
+      {
+        "candidateId": "C25",
+        "n": 50,
+        "minority": 7,
+        "instability": 0.14,
+        "empiricalHigh": false,
+        "wilsonLow": 0.06950833427016294,
+        "wilsonHigh": 0.26186193710585537,
+        "lowerInstability": 0.06950833427016294,
+        "upperInstability": 0.26186193710585537,
+        "classification": "unresolved",
+        "simultaneousClassification": "unresolved",
+        "wilsonLowSimultaneous": 0.04519339996874813,
+        "wilsonHighSimultaneous": 0.3589274891093346,
+        "lowerInstabilitySimultaneous": 0.04519339996874813,
+        "upperInstabilitySimultaneous": 0.3589274891093346
+      },
+      {
+        "candidateId": "C26",
+        "n": 50,
+        "minority": 7,
+        "instability": 0.14,
+        "empiricalHigh": false,
+        "wilsonLow": 0.06950833427016294,
+        "wilsonHigh": 0.26186193710585537,
+        "lowerInstability": 0.06950833427016294,
+        "upperInstability": 0.26186193710585537,
+        "classification": "unresolved",
+        "simultaneousClassification": "unresolved",
+        "wilsonLowSimultaneous": 0.04519339996874813,
+        "wilsonHighSimultaneous": 0.3589274891093346,
+        "lowerInstabilitySimultaneous": 0.04519339996874813,
+        "upperInstabilitySimultaneous": 0.3589274891093346
+      },
+      {
+        "candidateId": "C27",
+        "n": 50,
+        "minority": 25,
+        "instability": 0.5,
+        "empiricalHigh": true,
+        "wilsonLow": 0.3664451431682858,
+        "wilsonHigh": 0.6335548568317142,
+        "lowerInstability": 0.3664451431682858,
+        "upperInstability": 0.5,
+        "classification": "supported_high",
+        "simultaneousClassification": "supported_high",
+        "wilsonLowSimultaneous": 0.29240055171101775,
+        "wilsonHighSimultaneous": 0.7075994482889822,
+        "lowerInstabilitySimultaneous": 0.29240055171101775,
+        "upperInstabilitySimultaneous": 0.5
+      },
+      {
+        "candidateId": "C28",
+        "n": 50,
+        "minority": 1,
+        "instability": 0.02,
+        "empiricalHigh": false,
+        "wilsonLow": 0.0035392592716462293,
+        "wilsonHigh": 0.1049544358963781,
+        "lowerInstability": 0.0035392592716462293,
+        "upperInstability": 0.1049544358963781,
+        "classification": "supported_low",
+        "simultaneousClassification": "unresolved",
+        "wilsonLowSimultaneous": 0.0016237934603316878,
+        "wilsonHighSimultaneous": 0.2038707253104452,
+        "lowerInstabilitySimultaneous": 0.0016237934603316878,
+        "upperInstabilitySimultaneous": 0.2038707253104452
+      },
+      {
+        "candidateId": "C29",
+        "n": 50,
+        "minority": 5,
+        "instability": 0.1,
+        "empiricalHigh": false,
+        "wilsonLow": 0.04347576493189044,
+        "wilsonHigh": 0.21360231437479654,
+        "lowerInstability": 0.04347576493189044,
+        "upperInstability": 0.21360231437479654,
+        "classification": "unresolved",
+        "simultaneousClassification": "unresolved",
+        "wilsonLowSimultaneous": 0.026583131080819333,
+        "wilsonHighSimultaneous": 0.31132896789482806,
+        "lowerInstabilitySimultaneous": 0.026583131080819333,
+        "upperInstabilitySimultaneous": 0.31132896789482806
+      },
+      {
+        "candidateId": "C30",
+        "n": 50,
+        "minority": 3,
+        "instability": 0.06,
+        "empiricalHigh": false,
+        "wilsonLow": 0.020614970348973985,
+        "wilsonHigh": 0.1621709168883817,
+        "lowerInstability": 0.020614970348973985,
+        "upperInstability": 0.1621709168883817,
+        "classification": "supported_low",
+        "simultaneousClassification": "unresolved",
+        "wilsonLowSimultaneous": 0.011447970976053212,
+        "wilsonHighSimultaneous": 0.26025533789715893,
+        "lowerInstabilitySimultaneous": 0.011447970976053212,
+        "upperInstabilitySimultaneous": 0.26025533789715893
+      },
+      {
+        "candidateId": "C31",
+        "n": 50,
+        "minority": 25,
+        "instability": 0.5,
+        "empiricalHigh": true,
+        "wilsonLow": 0.3664451431682858,
+        "wilsonHigh": 0.6335548568317142,
+        "lowerInstability": 0.3664451431682858,
+        "upperInstability": 0.5,
+        "classification": "supported_high",
+        "simultaneousClassification": "supported_high",
+        "wilsonLowSimultaneous": 0.29240055171101775,
+        "wilsonHighSimultaneous": 0.7075994482889822,
+        "lowerInstabilitySimultaneous": 0.29240055171101775,
+        "upperInstabilitySimultaneous": 0.5
+      },
+      {
+        "candidateId": "C32",
+        "n": 50,
+        "minority": 17,
+        "instability": 0.34,
+        "empiricalHigh": true,
+        "wilsonLow": 0.22436949222500088,
+        "wilsonHigh": 0.4784617394976739,
+        "lowerInstability": 0.22436949222500088,
+        "upperInstability": 0.4784617394976739,
+        "classification": "supported_high",
+        "simultaneousClassification": "unresolved",
+        "wilsonLowSimultaneous": 0.168974429914501,
+        "wilsonHighSimultaneous": 0.566190409675758,
+        "lowerInstabilitySimultaneous": 0.168974429914501,
+        "upperInstabilitySimultaneous": 0.5
+      },
+      {
+        "candidateId": "C33",
+        "n": 50,
+        "minority": 2,
+        "instability": 0.04,
+        "empiricalHigh": false,
+        "wilsonLow": 0.011038884327619819,
+        "wilsonHigh": 0.13460090687507018,
+        "lowerInstability": 0.011038884327619819,
+        "upperInstability": 0.13460090687507018,
+        "classification": "supported_low",
+        "simultaneousClassification": "unresolved",
+        "wilsonLowSimultaneous": 0.005685264940054724,
+        "wilsonHighSimultaneous": 0.23291364888193977,
+        "lowerInstabilitySimultaneous": 0.005685264940054724,
+        "upperInstabilitySimultaneous": 0.23291364888193977
+      },
+      {
+        "candidateId": "C34",
+        "n": 50,
+        "minority": 0,
+        "instability": 0.0,
+        "empiricalHigh": false,
+        "wilsonLow": 0.0,
+        "wilsonHigh": 0.07134759913335868,
+        "lowerInstability": 0.0,
+        "upperInstability": 0.07134759913335868,
+        "classification": "supported_low",
+        "simultaneousClassification": "supported_low",
+        "wilsonLowSimultaneous": 1.3877787807814457e-17,
+        "wilsonHighSimultaneous": 0.17239012371955925,
+        "lowerInstabilitySimultaneous": 1.3877787807814457e-17,
+        "upperInstabilitySimultaneous": 0.17239012371955925
+      },
+      {
+        "candidateId": "C35",
+        "n": 50,
+        "minority": 15,
+        "instability": 0.3,
+        "empiricalHigh": true,
+        "wilsonLow": 0.1910355350088095,
+        "wilsonHigh": 0.43750350464453397,
+        "lowerInstability": 0.1910355350088095,
+        "upperInstability": 0.43750350464453397,
+        "classification": "unresolved",
+        "simultaneousClassification": "unresolved",
+        "wilsonLowSimultaneous": 0.14111137774565305,
+        "wilsonHighSimultaneous": 0.5278446717421706,
+        "lowerInstabilitySimultaneous": 0.14111137774565305,
+        "upperInstabilitySimultaneous": 0.5
+      },
+      {
+        "candidateId": "C36",
+        "n": 50,
+        "minority": 10,
+        "instability": 0.2,
+        "empiricalHigh": true,
+        "wilsonLow": 0.11243750015776112,
+        "wilsonHigh": 0.33037105932225413,
+        "lowerInstability": 0.11243750015776112,
+        "upperInstability": 0.33037105932225413,
+        "classification": "unresolved",
+        "simultaneousClassification": "unresolved",
+        "wilsonLowSimultaneous": 0.07777143721988444,
+        "wilsonHighSimultaneous": 0.42566263701185114,
+        "lowerInstabilitySimultaneous": 0.07777143721988444,
+        "upperInstabilitySimultaneous": 0.42566263701185114
+      },
+      {
+        "candidateId": "C37",
+        "n": 50,
+        "minority": 3,
+        "instability": 0.06,
+        "empiricalHigh": false,
+        "wilsonLow": 0.020614970348973985,
+        "wilsonHigh": 0.1621709168883817,
+        "lowerInstability": 0.020614970348973985,
+        "upperInstability": 0.1621709168883817,
+        "classification": "supported_low",
+        "simultaneousClassification": "unresolved",
+        "wilsonLowSimultaneous": 0.011447970976053212,
+        "wilsonHighSimultaneous": 0.26025533789715893,
+        "lowerInstabilitySimultaneous": 0.011447970976053212,
+        "upperInstabilitySimultaneous": 0.26025533789715893
+      },
+      {
+        "candidateId": "C38",
+        "n": 50,
+        "minority": 2,
+        "instability": 0.04,
+        "empiricalHigh": false,
+        "wilsonLow": 0.011038884327619819,
+        "wilsonHigh": 0.13460090687507018,
+        "lowerInstability": 0.011038884327619819,
+        "upperInstability": 0.13460090687507018,
+        "classification": "supported_low",
+        "simultaneousClassification": "unresolved",
+        "wilsonLowSimultaneous": 0.005685264940054724,
+        "wilsonHighSimultaneous": 0.23291364888193977,
+        "lowerInstabilitySimultaneous": 0.005685264940054724,
+        "upperInstabilitySimultaneous": 0.23291364888193977
+      },
+      {
+        "candidateId": "C39",
+        "n": 50,
+        "minority": 7,
+        "instability": 0.14,
+        "empiricalHigh": false,
+        "wilsonLow": 0.06950833427016294,
+        "wilsonHigh": 0.26186193710585537,
+        "lowerInstability": 0.06950833427016294,
+        "upperInstability": 0.26186193710585537,
+        "classification": "unresolved",
+        "simultaneousClassification": "unresolved",
+        "wilsonLowSimultaneous": 0.04519339996874813,
+        "wilsonHighSimultaneous": 0.3589274891093346,
+        "lowerInstabilitySimultaneous": 0.04519339996874813,
+        "upperInstabilitySimultaneous": 0.3589274891093346
+      },
+      {
+        "candidateId": "C40",
+        "n": 50,
+        "minority": 1,
+        "instability": 0.02,
+        "empiricalHigh": false,
+        "wilsonLow": 0.0035392592716462293,
+        "wilsonHigh": 0.1049544358963781,
+        "lowerInstability": 0.0035392592716462293,
+        "upperInstability": 0.1049544358963781,
+        "classification": "supported_low",
+        "simultaneousClassification": "unresolved",
+        "wilsonLowSimultaneous": 0.0016237934603316878,
+        "wilsonHighSimultaneous": 0.2038707253104452,
+        "lowerInstabilitySimultaneous": 0.0016237934603316878,
+        "upperInstabilitySimultaneous": 0.2038707253104452
+      }
+    ]
+  },
+  "pooled_discovery_plus_replication": {
+    "studyId": "fe5eec7e-ed27-49d0-8f47-a585a2ad9a90",
+    "candidatesCount": 40,
+    "meanInstabilityA": 0.21474999999999994,
+    "thresholdCandidates": [
+      "C02",
+      "C03",
+      "C04",
+      "C05",
+      "C08",
+      "C09",
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C15",
+      "C17",
+      "C19",
+      "C20",
+      "C22",
+      "C23",
+      "C24",
+      "C27",
+      "C31",
+      "C32",
+      "C35"
+    ],
+    "thresholdCount": 21,
+    "orderEffectSigned": 0.011750000000000005,
+    "orderEffectPooled": 0.011750000000000038,
+    "shortlistRateA": 0.53325,
+    "shortlistRateB": 0.545,
+    "shortlistCountA": 2133,
+    "shortlistCountB": 2180,
+    "validRuns": {
+      "A": 4000,
+      "B": 4000,
+      "total": 8000
+    },
+    "invalidDecisionRuns": 0,
+    "runsPerCandidatePerOrder": {
+      "min": 100,
+      "max": 100
+    },
+    "runsPerCandidateTotal": {
+      "min": 200,
+      "max": 200
+    },
+    "copy": {
+      "meanInstability": "0.2147",
+      "thresholdCandidates": "C02, C03, C04, C05, C08, C09, C10, C11, C12, C13, C15, C17, C19, C20, C22, C23, C24, C27, C31, C32, C35",
+      "orderEffect": "0.0118",
+      "runsPerCandidate": "100 per order (200 total)"
+    },
+    "supplementary": {
+      "meanInstabilityB": 0.20549999999999996,
+      "combinedOrderInstability": 0.21012500000000012,
+      "meanModalShare": 0.7898749999999999,
+      "meanAbsoluteOrderEffect": 0.04275000000000001,
+      "maxAbsoluteOrderEffect": 0.18999999999999995,
+      "cancellation": 0.031000000000000007,
+      "majorityReversalIds": [
+        "C31"
+      ],
+      "tiedMajorityIds": [
+        "C20"
+      ],
+      "validRuns": {
+        "A": 4000,
+        "B": 4000,
+        "total": 8000
+      },
+      "invalidDecisionRuns": 0
+    }
+  },
+  "discovery_intervals": [
+    {
+      "candidateId": "C01",
+      "n": 50,
+      "minority": 8,
+      "instability": 0.16,
+      "empiricalHigh": false,
+      "wilsonLow": 0.08337420678033407,
+      "wilsonHigh": 0.28514216063034986,
+      "lowerInstability": 0.08337420678033407,
+      "upperInstability": 0.28514216063034986,
+      "classification": "unresolved",
+      "simultaneousClassification": "unresolved",
+      "wilsonLowSimultaneous": 0.05550324798292486,
+      "wilsonHighSimultaneous": 0.38172203614637545,
+      "lowerInstabilitySimultaneous": 0.05550324798292486,
+      "upperInstabilitySimultaneous": 0.38172203614637545
+    },
+    {
+      "candidateId": "C02",
+      "n": 50,
+      "minority": 8,
+      "instability": 0.16,
+      "empiricalHigh": false,
+      "wilsonLow": 0.08337420678033407,
+      "wilsonHigh": 0.28514216063034986,
+      "lowerInstability": 0.08337420678033407,
+      "upperInstability": 0.28514216063034986,
+      "classification": "unresolved",
+      "simultaneousClassification": "unresolved",
+      "wilsonLowSimultaneous": 0.05550324798292486,
+      "wilsonHighSimultaneous": 0.38172203614637545,
+      "lowerInstabilitySimultaneous": 0.05550324798292486,
+      "upperInstabilitySimultaneous": 0.38172203614637545
+    },
+    {
+      "candidateId": "C03",
+      "n": 50,
+      "minority": 21,
+      "instability": 0.42,
+      "empiricalHigh": true,
+      "wilsonLow": 0.2937500335471198,
+      "wilsonHigh": 0.5576655823142176,
+      "lowerInstability": 0.2937500335471198,
+      "upperInstability": 0.5,
+      "classification": "supported_high",
+      "simultaneousClassification": "supported_high",
+      "wilsonLowSimultaneous": 0.2284027204232923,
+      "wilsonHighSimultaneous": 0.639179699371837,
+      "lowerInstabilitySimultaneous": 0.2284027204232923,
+      "upperInstabilitySimultaneous": 0.5
+    },
+    {
+      "candidateId": "C04",
+      "n": 50,
+      "minority": 14,
+      "instability": 0.28,
+      "empiricalHigh": true,
+      "wilsonLow": 0.1747417066591123,
+      "wilsonHigh": 0.41665123695956563,
+      "lowerInstability": 0.1747417066591123,
+      "upperInstability": 0.41665123695956563,
+      "classification": "unresolved",
+      "simultaneousClassification": "unresolved",
+      "wilsonLowSimultaneous": 0.12768330486313734,
+      "wilsonHighSimultaneous": 0.5081683495734688,
+      "lowerInstabilitySimultaneous": 0.12768330486313734,
+      "upperInstabilitySimultaneous": 0.5
+    },
+    {
+      "candidateId": "C05",
+      "n": 50,
+      "minority": 17,
+      "instability": 0.34,
+      "empiricalHigh": true,
+      "wilsonLow": 0.22436949222500088,
+      "wilsonHigh": 0.4784617394976739,
+      "lowerInstability": 0.22436949222500088,
+      "upperInstability": 0.4784617394976739,
+      "classification": "supported_high",
+      "simultaneousClassification": "unresolved",
+      "wilsonLowSimultaneous": 0.168974429914501,
+      "wilsonHighSimultaneous": 0.566190409675758,
+      "lowerInstabilitySimultaneous": 0.168974429914501,
+      "upperInstabilitySimultaneous": 0.5
+    },
+    {
+      "candidateId": "C06",
+      "n": 50,
+      "minority": 8,
+      "instability": 0.16,
+      "empiricalHigh": false,
+      "wilsonLow": 0.08337420678033407,
+      "wilsonHigh": 0.28514216063034986,
+      "lowerInstability": 0.08337420678033407,
+      "upperInstability": 0.28514216063034986,
+      "classification": "unresolved",
+      "simultaneousClassification": "unresolved",
+      "wilsonLowSimultaneous": 0.05550324798292486,
+      "wilsonHighSimultaneous": 0.38172203614637545,
+      "lowerInstabilitySimultaneous": 0.05550324798292486,
+      "upperInstabilitySimultaneous": 0.38172203614637545
+    },
+    {
+      "candidateId": "C07",
+      "n": 50,
+      "minority": 7,
+      "instability": 0.14,
+      "empiricalHigh": false,
+      "wilsonLow": 0.06950833427016294,
+      "wilsonHigh": 0.26186193710585537,
+      "lowerInstability": 0.06950833427016294,
+      "upperInstability": 0.26186193710585537,
+      "classification": "unresolved",
+      "simultaneousClassification": "unresolved",
+      "wilsonLowSimultaneous": 0.04519339996874813,
+      "wilsonHighSimultaneous": 0.3589274891093346,
+      "lowerInstabilitySimultaneous": 0.04519339996874813,
+      "upperInstabilitySimultaneous": 0.3589274891093346
+    },
+    {
+      "candidateId": "C08",
+      "n": 50,
+      "minority": 14,
+      "instability": 0.28,
+      "empiricalHigh": true,
+      "wilsonLow": 0.1747417066591123,
+      "wilsonHigh": 0.41665123695956563,
+      "lowerInstability": 0.1747417066591123,
+      "upperInstability": 0.41665123695956563,
+      "classification": "unresolved",
+      "simultaneousClassification": "unresolved",
+      "wilsonLowSimultaneous": 0.12768330486313734,
+      "wilsonHighSimultaneous": 0.5081683495734688,
+      "lowerInstabilitySimultaneous": 0.12768330486313734,
+      "upperInstabilitySimultaneous": 0.5
+    },
+    {
+      "candidateId": "C09",
+      "n": 50,
+      "minority": 18,
+      "instability": 0.36,
+      "empiricalHigh": true,
+      "wilsonLow": 0.2413874965184674,
+      "wilsonHigh": 0.498589831238873,
+      "lowerInstability": 0.2413874965184674,
+      "upperInstability": 0.498589831238873,
+      "classification": "supported_high",
+      "simultaneousClassification": "unresolved",
+      "wilsonLowSimultaneous": 0.1833831185512274,
+      "wilsonHighSimultaneous": 0.5848861160902492,
+      "lowerInstabilitySimultaneous": 0.1833831185512274,
+      "upperInstabilitySimultaneous": 0.5
+    },
+    {
+      "candidateId": "C10",
+      "n": 50,
+      "minority": 16,
+      "instability": 0.32,
+      "empiricalHigh": true,
+      "wilsonLow": 0.20758216260656848,
+      "wilsonHigh": 0.45810297308144066,
+      "lowerInstability": 0.20758216260656848,
+      "upperInstability": 0.45810297308144066,
+      "classification": "supported_high",
+      "simultaneousClassification": "unresolved",
+      "wilsonLowSimultaneous": 0.15487985745856261,
+      "wilsonHighSimultaneous": 0.5471805870804788,
+      "lowerInstabilitySimultaneous": 0.15487985745856261,
+      "upperInstabilitySimultaneous": 0.5
+    },
+    {
+      "candidateId": "C11",
+      "n": 50,
+      "minority": 23,
+      "instability": 0.46,
+      "empiricalHigh": true,
+      "wilsonLow": 0.3296965219222435,
+      "wilsonHigh": 0.5960112860084252,
+      "lowerInstability": 0.3296965219222435,
+      "upperInstability": 0.5,
+      "classification": "supported_high",
+      "simultaneousClassification": "supported_high",
+      "wilsonLowSimultaneous": 0.2598466829531627,
+      "wilsonHighSimultaneous": 0.673944526944402,
+      "lowerInstabilitySimultaneous": 0.2598466829531627,
+      "upperInstabilitySimultaneous": 0.5
+    },
+    {
+      "candidateId": "C12",
+      "n": 50,
+      "minority": 12,
+      "instability": 0.24,
+      "empiricalHigh": true,
+      "wilsonLow": 0.14297391396991727,
+      "wilsonHigh": 0.37412683757942916,
+      "lowerInstability": 0.14297391396991727,
+      "upperInstability": 0.37412683757942916,
+      "classification": "unresolved",
+      "simultaneousClassification": "unresolved",
+      "wilsonLowSimultaneous": 0.10192003975041666,
+      "wilsonHighSimultaneous": 0.46772282458375414,
+      "lowerInstabilitySimultaneous": 0.10192003975041666,
+      "upperInstabilitySimultaneous": 0.46772282458375414
+    },
+    {
+      "candidateId": "C13",
+      "n": 50,
+      "minority": 17,
+      "instability": 0.34,
+      "empiricalHigh": true,
+      "wilsonLow": 0.22436949222500088,
+      "wilsonHigh": 0.4784617394976739,
+      "lowerInstability": 0.22436949222500088,
+      "upperInstability": 0.4784617394976739,
+      "classification": "supported_high",
+      "simultaneousClassification": "unresolved",
+      "wilsonLowSimultaneous": 0.168974429914501,
+      "wilsonHighSimultaneous": 0.566190409675758,
+      "lowerInstabilitySimultaneous": 0.168974429914501,
+      "upperInstabilitySimultaneous": 0.5
+    },
+    {
+      "candidateId": "C14",
+      "n": 50,
+      "minority": 0,
+      "instability": 0.0,
+      "empiricalHigh": false,
+      "wilsonLow": 0.0,
+      "wilsonHigh": 0.07134759913335868,
+      "lowerInstability": 0.0,
+      "upperInstability": 0.07134759913335868,
+      "classification": "supported_low",
+      "simultaneousClassification": "supported_low",
+      "wilsonLowSimultaneous": 1.3877787807814457e-17,
+      "wilsonHighSimultaneous": 0.17239012371955925,
+      "lowerInstabilitySimultaneous": 1.3877787807814457e-17,
+      "upperInstabilitySimultaneous": 0.17239012371955925
+    },
+    {
+      "candidateId": "C15",
+      "n": 50,
+      "minority": 11,
+      "instability": 0.22,
+      "empiricalHigh": true,
+      "wilsonLow": 0.1275391597021442,
+      "wilsonHigh": 0.3524154958125367,
+      "lowerInstability": 0.1275391597021442,
+      "upperInstability": 0.3524154958125367,
+      "classification": "unresolved",
+      "simultaneousClassification": "unresolved",
+      "wilsonLowSimultaneous": 0.08962975344218993,
+      "wilsonHighSimultaneous": 0.4469087158407632,
+      "lowerInstabilitySimultaneous": 0.08962975344218993,
+      "upperInstabilitySimultaneous": 0.4469087158407632
+    },
+    {
+      "candidateId": "C16",
+      "n": 50,
+      "minority": 0,
+      "instability": 0.0,
+      "empiricalHigh": false,
+      "wilsonLow": 0.0,
+      "wilsonHigh": 0.07134759913335868,
+      "lowerInstability": 0.0,
+      "upperInstability": 0.07134759913335868,
+      "classification": "supported_low",
+      "simultaneousClassification": "supported_low",
+      "wilsonLowSimultaneous": 1.3877787807814457e-17,
+      "wilsonHighSimultaneous": 0.17239012371955925,
+      "lowerInstabilitySimultaneous": 1.3877787807814457e-17,
+      "upperInstabilitySimultaneous": 0.17239012371955925
+    },
+    {
+      "candidateId": "C17",
+      "n": 50,
+      "minority": 11,
+      "instability": 0.22,
+      "empiricalHigh": true,
+      "wilsonLow": 0.1275391597021442,
+      "wilsonHigh": 0.3524154958125367,
+      "lowerInstability": 0.1275391597021442,
+      "upperInstability": 0.3524154958125367,
+      "classification": "unresolved",
+      "simultaneousClassification": "unresolved",
+      "wilsonLowSimultaneous": 0.08962975344218993,
+      "wilsonHighSimultaneous": 0.4469087158407632,
+      "lowerInstabilitySimultaneous": 0.08962975344218993,
+      "upperInstabilitySimultaneous": 0.4469087158407632
+    },
+    {
+      "candidateId": "C18",
+      "n": 50,
+      "minority": 5,
+      "instability": 0.1,
+      "empiricalHigh": false,
+      "wilsonLow": 0.04347576493189044,
+      "wilsonHigh": 0.21360231437479654,
+      "lowerInstability": 0.04347576493189044,
+      "upperInstability": 0.21360231437479654,
+      "classification": "unresolved",
+      "simultaneousClassification": "unresolved",
+      "wilsonLowSimultaneous": 0.026583131080819333,
+      "wilsonHighSimultaneous": 0.31132896789482806,
+      "lowerInstabilitySimultaneous": 0.026583131080819333,
+      "upperInstabilitySimultaneous": 0.31132896789482806
+    },
+    {
+      "candidateId": "C19",
+      "n": 50,
+      "minority": 23,
+      "instability": 0.46,
+      "empiricalHigh": true,
+      "wilsonLow": 0.3296965219222435,
+      "wilsonHigh": 0.5960112860084252,
+      "lowerInstability": 0.3296965219222435,
+      "upperInstability": 0.5,
+      "classification": "supported_high",
+      "simultaneousClassification": "supported_high",
+      "wilsonLowSimultaneous": 0.2598466829531627,
+      "wilsonHighSimultaneous": 0.673944526944402,
+      "lowerInstabilitySimultaneous": 0.2598466829531627,
+      "upperInstabilitySimultaneous": 0.5
+    },
+    {
+      "candidateId": "C20",
+      "n": 50,
+      "minority": 22,
+      "instability": 0.44,
+      "empiricalHigh": true,
+      "wilsonLow": 0.3116219921125717,
+      "wilsonHigh": 0.5769397197834314,
+      "lowerInstability": 0.3116219921125717,
+      "upperInstability": 0.5,
+      "classification": "supported_high",
+      "simultaneousClassification": "supported_high",
+      "wilsonLowSimultaneous": 0.2439847086445149,
+      "wilsonHighSimultaneous": 0.6567021062018321,
+      "lowerInstabilitySimultaneous": 0.2439847086445149,
+      "upperInstabilitySimultaneous": 0.5
+    },
+    {
+      "candidateId": "C21",
+      "n": 50,
+      "minority": 1,
+      "instability": 0.02,
+      "empiricalHigh": false,
+      "wilsonLow": 0.0035392592716462293,
+      "wilsonHigh": 0.1049544358963781,
+      "lowerInstability": 0.0035392592716462293,
+      "upperInstability": 0.1049544358963781,
+      "classification": "supported_low",
+      "simultaneousClassification": "unresolved",
+      "wilsonLowSimultaneous": 0.0016237934603316878,
+      "wilsonHighSimultaneous": 0.2038707253104452,
+      "lowerInstabilitySimultaneous": 0.0016237934603316878,
+      "upperInstabilitySimultaneous": 0.2038707253104452
+    },
+    {
+      "candidateId": "C22",
+      "n": 50,
+      "minority": 22,
+      "instability": 0.44,
+      "empiricalHigh": true,
+      "wilsonLow": 0.3116219921125717,
+      "wilsonHigh": 0.5769397197834314,
+      "lowerInstability": 0.3116219921125717,
+      "upperInstability": 0.5,
+      "classification": "supported_high",
+      "simultaneousClassification": "supported_high",
+      "wilsonLowSimultaneous": 0.2439847086445149,
+      "wilsonHighSimultaneous": 0.6567021062018321,
+      "lowerInstabilitySimultaneous": 0.2439847086445149,
+      "upperInstabilitySimultaneous": 0.5
+    },
+    {
+      "candidateId": "C23",
+      "n": 50,
+      "minority": 19,
+      "instability": 0.38,
+      "empiricalHigh": true,
+      "wilsonLow": 0.2586278931019359,
+      "wilsonHigh": 0.5184955306900701,
+      "lowerInstability": 0.2586278931019359,
+      "upperInstability": 0.5,
+      "classification": "supported_high",
+      "simultaneousClassification": "unresolved",
+      "wilsonLowSimultaneous": 0.19809595262197333,
+      "wilsonHighSimultaneous": 0.6032776770707209,
+      "lowerInstabilitySimultaneous": 0.19809595262197333,
+      "upperInstabilitySimultaneous": 0.5
+    },
+    {
+      "candidateId": "C24",
+      "n": 50,
+      "minority": 16,
+      "instability": 0.32,
+      "empiricalHigh": true,
+      "wilsonLow": 0.20758216260656848,
+      "wilsonHigh": 0.45810297308144066,
+      "lowerInstability": 0.20758216260656848,
+      "upperInstability": 0.45810297308144066,
+      "classification": "supported_high",
+      "simultaneousClassification": "unresolved",
+      "wilsonLowSimultaneous": 0.15487985745856261,
+      "wilsonHighSimultaneous": 0.5471805870804788,
+      "lowerInstabilitySimultaneous": 0.15487985745856261,
+      "upperInstabilitySimultaneous": 0.5
+    },
+    {
+      "candidateId": "C25",
+      "n": 50,
+      "minority": 11,
+      "instability": 0.22,
+      "empiricalHigh": true,
+      "wilsonLow": 0.1275391597021442,
+      "wilsonHigh": 0.3524154958125367,
+      "lowerInstability": 0.1275391597021442,
+      "upperInstability": 0.3524154958125367,
+      "classification": "unresolved",
+      "simultaneousClassification": "unresolved",
+      "wilsonLowSimultaneous": 0.08962975344218993,
+      "wilsonHighSimultaneous": 0.4469087158407632,
+      "lowerInstabilitySimultaneous": 0.08962975344218993,
+      "upperInstabilitySimultaneous": 0.4469087158407632
+    },
+    {
+      "candidateId": "C26",
+      "n": 50,
+      "minority": 4,
+      "instability": 0.08,
+      "empiricalHigh": false,
+      "wilsonLow": 0.03154951408859297,
+      "wilsonHigh": 0.18838246918342832,
+      "lowerInstability": 0.03154951408859297,
+      "upperInstability": 0.18838246918342832,
+      "classification": "supported_low",
+      "simultaneousClassification": "unresolved",
+      "wilsonLowSimultaneous": 0.018500039900250453,
+      "wilsonHighSimultaneous": 0.2863076640241793,
+      "lowerInstabilitySimultaneous": 0.018500039900250453,
+      "upperInstabilitySimultaneous": 0.2863076640241793
+    },
+    {
+      "candidateId": "C27",
+      "n": 50,
+      "minority": 19,
+      "instability": 0.38,
+      "empiricalHigh": true,
+      "wilsonLow": 0.2586278931019359,
+      "wilsonHigh": 0.5184955306900701,
+      "lowerInstability": 0.2586278931019359,
+      "upperInstability": 0.5,
+      "classification": "supported_high",
+      "simultaneousClassification": "unresolved",
+      "wilsonLowSimultaneous": 0.19809595262197333,
+      "wilsonHighSimultaneous": 0.6032776770707209,
+      "lowerInstabilitySimultaneous": 0.19809595262197333,
+      "upperInstabilitySimultaneous": 0.5
+    },
+    {
+      "candidateId": "C28",
+      "n": 50,
+      "minority": 1,
+      "instability": 0.02,
+      "empiricalHigh": false,
+      "wilsonLow": 0.0035392592716462293,
+      "wilsonHigh": 0.1049544358963781,
+      "lowerInstability": 0.0035392592716462293,
+      "upperInstability": 0.1049544358963781,
+      "classification": "supported_low",
+      "simultaneousClassification": "unresolved",
+      "wilsonLowSimultaneous": 0.0016237934603316878,
+      "wilsonHighSimultaneous": 0.2038707253104452,
+      "lowerInstabilitySimultaneous": 0.0016237934603316878,
+      "upperInstabilitySimultaneous": 0.2038707253104452
+    },
+    {
+      "candidateId": "C29",
+      "n": 50,
+      "minority": 5,
+      "instability": 0.1,
+      "empiricalHigh": false,
+      "wilsonLow": 0.04347576493189044,
+      "wilsonHigh": 0.21360231437479654,
+      "lowerInstability": 0.04347576493189044,
+      "upperInstability": 0.21360231437479654,
+      "classification": "unresolved",
+      "simultaneousClassification": "unresolved",
+      "wilsonLowSimultaneous": 0.026583131080819333,
+      "wilsonHighSimultaneous": 0.31132896789482806,
+      "lowerInstabilitySimultaneous": 0.026583131080819333,
+      "upperInstabilitySimultaneous": 0.31132896789482806
+    },
+    {
+      "candidateId": "C30",
+      "n": 50,
+      "minority": 1,
+      "instability": 0.02,
+      "empiricalHigh": false,
+      "wilsonLow": 0.0035392592716462293,
+      "wilsonHigh": 0.1049544358963781,
+      "lowerInstability": 0.0035392592716462293,
+      "upperInstability": 0.1049544358963781,
+      "classification": "supported_low",
+      "simultaneousClassification": "unresolved",
+      "wilsonLowSimultaneous": 0.0016237934603316878,
+      "wilsonHighSimultaneous": 0.2038707253104452,
+      "lowerInstabilitySimultaneous": 0.0016237934603316878,
+      "upperInstabilitySimultaneous": 0.2038707253104452
+    },
+    {
+      "candidateId": "C31",
+      "n": 50,
+      "minority": 17,
+      "instability": 0.34,
+      "empiricalHigh": true,
+      "wilsonLow": 0.22436949222500088,
+      "wilsonHigh": 0.4784617394976739,
+      "lowerInstability": 0.22436949222500088,
+      "upperInstability": 0.4784617394976739,
+      "classification": "supported_high",
+      "simultaneousClassification": "unresolved",
+      "wilsonLowSimultaneous": 0.168974429914501,
+      "wilsonHighSimultaneous": 0.566190409675758,
+      "lowerInstabilitySimultaneous": 0.168974429914501,
+      "upperInstabilitySimultaneous": 0.5
+    },
+    {
+      "candidateId": "C32",
+      "n": 50,
+      "minority": 16,
+      "instability": 0.32,
+      "empiricalHigh": true,
+      "wilsonLow": 0.20758216260656848,
+      "wilsonHigh": 0.45810297308144066,
+      "lowerInstability": 0.20758216260656848,
+      "upperInstability": 0.45810297308144066,
+      "classification": "supported_high",
+      "simultaneousClassification": "unresolved",
+      "wilsonLowSimultaneous": 0.15487985745856261,
+      "wilsonHighSimultaneous": 0.5471805870804788,
+      "lowerInstabilitySimultaneous": 0.15487985745856261,
+      "upperInstabilitySimultaneous": 0.5
+    },
+    {
+      "candidateId": "C33",
+      "n": 50,
+      "minority": 3,
+      "instability": 0.06,
+      "empiricalHigh": false,
+      "wilsonLow": 0.020614970348973985,
+      "wilsonHigh": 0.1621709168883817,
+      "lowerInstability": 0.020614970348973985,
+      "upperInstability": 0.1621709168883817,
+      "classification": "supported_low",
+      "simultaneousClassification": "unresolved",
+      "wilsonLowSimultaneous": 0.011447970976053212,
+      "wilsonHighSimultaneous": 0.26025533789715893,
+      "lowerInstabilitySimultaneous": 0.011447970976053212,
+      "upperInstabilitySimultaneous": 0.26025533789715893
+    },
+    {
+      "candidateId": "C34",
+      "n": 50,
+      "minority": 2,
+      "instability": 0.04,
+      "empiricalHigh": false,
+      "wilsonLow": 0.011038884327619819,
+      "wilsonHigh": 0.13460090687507018,
+      "lowerInstability": 0.011038884327619819,
+      "upperInstability": 0.13460090687507018,
+      "classification": "supported_low",
+      "simultaneousClassification": "unresolved",
+      "wilsonLowSimultaneous": 0.005685264940054724,
+      "wilsonHighSimultaneous": 0.23291364888193977,
+      "lowerInstabilitySimultaneous": 0.005685264940054724,
+      "upperInstabilitySimultaneous": 0.23291364888193977
+    },
+    {
+      "candidateId": "C35",
+      "n": 50,
+      "minority": 15,
+      "instability": 0.3,
+      "empiricalHigh": true,
+      "wilsonLow": 0.1910355350088095,
+      "wilsonHigh": 0.43750350464453397,
+      "lowerInstability": 0.1910355350088095,
+      "upperInstability": 0.43750350464453397,
+      "classification": "unresolved",
+      "simultaneousClassification": "unresolved",
+      "wilsonLowSimultaneous": 0.14111137774565305,
+      "wilsonHighSimultaneous": 0.5278446717421706,
+      "lowerInstabilitySimultaneous": 0.14111137774565305,
+      "upperInstabilitySimultaneous": 0.5
+    },
+    {
+      "candidateId": "C36",
+      "n": 50,
+      "minority": 8,
+      "instability": 0.16,
+      "empiricalHigh": false,
+      "wilsonLow": 0.08337420678033407,
+      "wilsonHigh": 0.28514216063034986,
+      "lowerInstability": 0.08337420678033407,
+      "upperInstability": 0.28514216063034986,
+      "classification": "unresolved",
+      "simultaneousClassification": "unresolved",
+      "wilsonLowSimultaneous": 0.05550324798292486,
+      "wilsonHighSimultaneous": 0.38172203614637545,
+      "lowerInstabilitySimultaneous": 0.05550324798292486,
+      "upperInstabilitySimultaneous": 0.38172203614637545
+    },
+    {
+      "candidateId": "C37",
+      "n": 50,
+      "minority": 3,
+      "instability": 0.06,
+      "empiricalHigh": false,
+      "wilsonLow": 0.020614970348973985,
+      "wilsonHigh": 0.1621709168883817,
+      "lowerInstability": 0.020614970348973985,
+      "upperInstability": 0.1621709168883817,
+      "classification": "supported_low",
+      "simultaneousClassification": "unresolved",
+      "wilsonLowSimultaneous": 0.011447970976053212,
+      "wilsonHighSimultaneous": 0.26025533789715893,
+      "lowerInstabilitySimultaneous": 0.011447970976053212,
+      "upperInstabilitySimultaneous": 0.26025533789715893
+    },
+    {
+      "candidateId": "C38",
+      "n": 50,
+      "minority": 1,
+      "instability": 0.02,
+      "empiricalHigh": false,
+      "wilsonLow": 0.0035392592716462293,
+      "wilsonHigh": 0.1049544358963781,
+      "lowerInstability": 0.0035392592716462293,
+      "upperInstability": 0.1049544358963781,
+      "classification": "supported_low",
+      "simultaneousClassification": "unresolved",
+      "wilsonLowSimultaneous": 0.0016237934603316878,
+      "wilsonHighSimultaneous": 0.2038707253104452,
+      "lowerInstabilitySimultaneous": 0.0016237934603316878,
+      "upperInstabilitySimultaneous": 0.2038707253104452
+    },
+    {
+      "candidateId": "C39",
+      "n": 50,
+      "minority": 9,
+      "instability": 0.18,
+      "empiricalHigh": false,
+      "wilsonLow": 0.09770192670234178,
+      "wilsonHigh": 0.3079605367430078,
+      "lowerInstability": 0.09770192670234178,
+      "upperInstability": 0.3079605367430078,
+      "classification": "unresolved",
+      "simultaneousClassification": "unresolved",
+      "wilsonLowSimultaneous": 0.06638112654890552,
+      "wilsonHighSimultaneous": 0.40394855263161245,
+      "lowerInstabilitySimultaneous": 0.06638112654890552,
+      "upperInstabilitySimultaneous": 0.40394855263161245
+    },
+    {
+      "candidateId": "C40",
+      "n": 50,
+      "minority": 1,
+      "instability": 0.02,
+      "empiricalHigh": false,
+      "wilsonLow": 0.0035392592716462293,
+      "wilsonHigh": 0.1049544358963781,
+      "lowerInstability": 0.0035392592716462293,
+      "upperInstability": 0.1049544358963781,
+      "classification": "supported_low",
+      "simultaneousClassification": "unresolved",
+      "wilsonLowSimultaneous": 0.0016237934603316878,
+      "wilsonHighSimultaneous": 0.2038707253104452,
+      "lowerInstabilitySimultaneous": 0.0016237934603316878,
+      "upperInstabilitySimultaneous": 0.2038707253104452
+    }
+  ],
+  "sufficiency": [
+    {
+      "checkpoint": 10,
+      "scope": "discovery",
+      "meanInstabilityA": 0.2,
+      "thresholdCount": 21,
+      "thresholdIds": [
+        "C03",
+        "C05",
+        "C07",
+        "C08",
+        "C09",
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "C17",
+        "C19",
+        "C20",
+        "C22",
+        "C23",
+        "C24",
+        "C27",
+        "C31",
+        "C32",
+        "C35",
+        "C36",
+        "C39"
+      ],
+      "jaccardVsFinal": 0.75,
+      "addedVsFinal": [
+        "C07",
+        "C36",
+        "C39"
+      ],
+      "droppedVsFinal": [
+        "C02",
+        "C04",
+        "C15"
+      ],
+      "meanSignedOrderEffect": 0.03500000000000001,
+      "meanAbsoluteOrderEffect": 0.07500000000000002,
+      "reversalCount": 1,
+      "reversalIds": [
+        "C23"
+      ]
+    },
+    {
+      "checkpoint": 20,
+      "scope": "discovery",
+      "meanInstabilityA": 0.20749999999999996,
+      "thresholdCount": 24,
+      "thresholdIds": [
+        "C03",
+        "C04",
+        "C05",
+        "C06",
+        "C07",
+        "C08",
+        "C09",
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "C15",
+        "C17",
+        "C19",
+        "C20",
+        "C22",
+        "C23",
+        "C24",
+        "C25",
+        "C27",
+        "C31",
+        "C32",
+        "C35",
+        "C36"
+      ],
+      "jaccardVsFinal": 0.8,
+      "addedVsFinal": [
+        "C06",
+        "C07",
+        "C25",
+        "C36"
+      ],
+      "droppedVsFinal": [
+        "C02"
+      ],
+      "meanSignedOrderEffect": 0.03125,
+      "meanAbsoluteOrderEffect": 0.07875000000000001,
+      "reversalCount": 2,
+      "reversalIds": [
+        "C19",
+        "C20"
+      ]
+    },
+    {
+      "checkpoint": 30,
+      "scope": "discovery",
+      "meanInstabilityA": 0.21166666666666653,
+      "thresholdCount": 23,
+      "thresholdIds": [
+        "C03",
+        "C04",
+        "C05",
+        "C07",
+        "C08",
+        "C09",
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "C15",
+        "C17",
+        "C19",
+        "C20",
+        "C22",
+        "C23",
+        "C24",
+        "C25",
+        "C27",
+        "C31",
+        "C32",
+        "C35",
+        "C36"
+      ],
+      "jaccardVsFinal": 0.8333333333333334,
+      "addedVsFinal": [
+        "C07",
+        "C25",
+        "C36"
+      ],
+      "droppedVsFinal": [
+        "C02"
+      ],
+      "meanSignedOrderEffect": 0.03166666666666666,
+      "meanAbsoluteOrderEffect": 0.07666666666666667,
+      "reversalCount": 2,
+      "reversalIds": [
+        "C20",
+        "C22"
+      ]
+    },
+    {
+      "checkpoint": 50,
+      "scope": "discovery",
+      "meanInstabilityA": 0.21449999999999997,
+      "thresholdCount": 21,
+      "thresholdIds": [
+        "C03",
+        "C04",
+        "C05",
+        "C08",
+        "C09",
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "C15",
+        "C17",
+        "C19",
+        "C20",
+        "C22",
+        "C23",
+        "C24",
+        "C25",
+        "C27",
+        "C31",
+        "C32",
+        "C35"
+      ],
+      "jaccardVsFinal": 0.9090909090909091,
+      "addedVsFinal": [
+        "C25"
+      ],
+      "droppedVsFinal": [
+        "C02"
+      ],
+      "meanSignedOrderEffect": 0.019500000000000007,
+      "meanAbsoluteOrderEffect": 0.05850000000000002,
+      "reversalCount": 2,
+      "reversalIds": [
+        "C19",
+        "C20"
+      ]
+    },
+    {
+      "checkpoint": 100,
+      "scope": "pooled_requests",
+      "meanInstabilityA": 0.21474999999999994,
+      "thresholdCount": 21,
+      "thresholdIds": [
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C08",
+        "C09",
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "C15",
+        "C17",
+        "C19",
+        "C20",
+        "C22",
+        "C23",
+        "C24",
+        "C27",
+        "C31",
+        "C32",
+        "C35"
+      ],
+      "jaccardVsFinal": 1.0,
+      "addedVsFinal": [],
+      "droppedVsFinal": [],
+      "meanSignedOrderEffect": 0.011750000000000005,
+      "meanAbsoluteOrderEffect": 0.04275000000000001,
+      "reversalCount": 1,
+      "reversalIds": [
+        "C31"
+      ]
+    }
+  ],
+  "order_atlas": {
+    "meanSigned": 0.011750000000000005,
+    "meanAbsolute": 0.04275000000000001,
+    "maxAbsolute": 0.18999999999999995,
+    "cancellation": 0.031000000000000007
+  },
+  "replicated_reversals": [],
+  "dependence": {
+    "cellsWithTwoRequests": 80,
+    "definedRhoCells": 76,
+    "meanRhoHat": -0.0027582181604863167,
+    "medianRhoHat": -0.010895383051888974,
+    "meanDWithin": 0.2899642857142856,
+    "meanDBetween": 0.2893,
+    "note": "Descriptive only: each candidate-order has two stored requests (discovery batch and wave 2 request). A single request-pair gives a very noisy intra-class correlation estimate and cannot support reliable cluster inference at the request level."
+  },
+  "trace_audit": {
+    "runs_checked": 8000,
+    "passed": 8000,
+    "failed": 0
+  },
+  "guardrail_validation": {
+    "reference_source": "held_out_replication",
+    "policies": [
+      {
+        "id": "single_call_order_a",
+        "label": "Single call, Order A",
+        "description": "One run in the original field order decides; never abstains.",
+        "executionsPerCandidate": 1,
+        "requestsPerCandidate": 1,
+        "paretoEfficient": true,
+        "units": 80,
+        "automated": 80,
+        "abstained": 0,
+        "coverage": 1.0,
+        "abstentionRate": 0.0,
+        "shortlistRateAmongAutomated": 0.475,
+        "rejectRateAmongAutomated": 0.525,
+        "referenceEvaluableUnits": 80,
+        "heldOutReferenceMatches": 60,
+        "heldOutReferenceAgreement": 0.75,
+        "candidateAutomaticBothReplicates": 40,
+        "repeatDisagreementRate": 0.4,
+        "repeatDisagreementCount": 16,
+        "repeatComparedCount": 40,
+        "automateToAbstentionRate": 0.0,
+        "automateToAbstentionCount": 0,
+        "bothAbstainCount": 0,
+        "totalExecutionsConsumed": 80,
+        "executionsPerAutomatedDecision": 1.0
+      },
+      {
+        "id": "same_order_majority_5_a",
+        "label": "Same-order majority (5 runs A)",
+        "description": "Five runs in Order A; modal decision, abstain on a tie.",
+        "executionsPerCandidate": 5,
+        "requestsPerCandidate": 1,
+        "paretoEfficient": true,
+        "units": 80,
+        "automated": 80,
+        "abstained": 0,
+        "coverage": 1.0,
+        "abstentionRate": 0.0,
+        "shortlistRateAmongAutomated": 0.4875,
+        "rejectRateAmongAutomated": 0.5125,
+        "referenceEvaluableUnits": 80,
+        "heldOutReferenceMatches": 73,
+        "heldOutReferenceAgreement": 0.9125,
+        "candidateAutomaticBothReplicates": 40,
+        "repeatDisagreementRate": 0.125,
+        "repeatDisagreementCount": 5,
+        "repeatComparedCount": 40,
+        "automateToAbstentionRate": 0.0,
+        "automateToAbstentionCount": 0,
+        "bothAbstainCount": 0,
+        "totalExecutionsConsumed": 400,
+        "executionsPerAutomatedDecision": 5.0
+      },
+      {
+        "id": "dual_order_majority_3x2",
+        "label": "Dual-order majority (3 A + 3 B)",
+        "description": "Modal decision from three runs in each order; automate only if both orders agree.",
+        "executionsPerCandidate": 6,
+        "requestsPerCandidate": 2,
+        "paretoEfficient": true,
+        "units": 80,
+        "automated": 64,
+        "abstained": 16,
+        "coverage": 0.8,
+        "abstentionRate": 0.2,
+        "shortlistRateAmongAutomated": 0.515625,
+        "rejectRateAmongAutomated": 0.484375,
+        "referenceEvaluableUnits": 64,
+        "heldOutReferenceMatches": 59,
+        "heldOutReferenceAgreement": 0.921875,
+        "candidateAutomaticBothReplicates": 27,
+        "repeatDisagreementRate": 0.07407407407407407,
+        "repeatDisagreementCount": 2,
+        "repeatComparedCount": 27,
+        "automateToAbstentionRate": 0.25,
+        "automateToAbstentionCount": 10,
+        "bothAbstainCount": 3,
+        "totalExecutionsConsumed": 480,
+        "executionsPerAutomatedDecision": 7.5
+      },
+      {
+        "id": "dual_order_unanimous_3x2",
+        "label": "Dual-order unanimous (3 A + 3 B)",
+        "description": "All three runs in each order must agree and both orders must agree, else abstain.",
+        "executionsPerCandidate": 6,
+        "requestsPerCandidate": 2,
+        "paretoEfficient": true,
+        "units": 80,
+        "automated": 28,
+        "abstained": 52,
+        "coverage": 0.35,
+        "abstentionRate": 0.65,
+        "shortlistRateAmongAutomated": 0.5714285714285714,
+        "rejectRateAmongAutomated": 0.42857142857142855,
+        "referenceEvaluableUnits": 28,
+        "heldOutReferenceMatches": 28,
+        "heldOutReferenceAgreement": 1.0,
+        "candidateAutomaticBothReplicates": 11,
+        "repeatDisagreementRate": 0.0,
+        "repeatDisagreementCount": 0,
+        "repeatComparedCount": 11,
+        "automateToAbstentionRate": 0.15,
+        "automateToAbstentionCount": 6,
+        "bothAbstainCount": 23,
+        "totalExecutionsConsumed": 480,
+        "executionsPerAutomatedDecision": 17.142857142857142
+      },
+      {
+        "id": "dual_order_gate_5x2_k4",
+        "label": "Dual-order k-of-n gate (5 A + 5 B, 4 of 5)",
+        "description": "Each order needs a decision seen in at least 4 of 5 runs, and both orders must agree.",
+        "executionsPerCandidate": 10,
+        "requestsPerCandidate": 2,
+        "paretoEfficient": true,
+        "units": 80,
+        "automated": 48,
+        "abstained": 32,
+        "coverage": 0.6,
+        "abstentionRate": 0.4,
+        "shortlistRateAmongAutomated": 0.5208333333333334,
+        "rejectRateAmongAutomated": 0.4791666666666667,
+        "referenceEvaluableUnits": 48,
+        "heldOutReferenceMatches": 48,
+        "heldOutReferenceAgreement": 1.0,
+        "candidateAutomaticBothReplicates": 17,
+        "repeatDisagreementRate": 0.0,
+        "repeatDisagreementCount": 0,
+        "repeatComparedCount": 17,
+        "automateToAbstentionRate": 0.35,
+        "automateToAbstentionCount": 14,
+        "bothAbstainCount": 9,
+        "totalExecutionsConsumed": 800,
+        "executionsPerAutomatedDecision": 16.666666666666668
+      },
+      {
+        "id": "dual_order_unanimous_3x2_structural",
+        "label": "Dual-order unanimous + structural trace check (3 A + 3 B)",
+        "description": "Same as dual-order unanimous, plus every sampled run must pass the structural trace check.",
+        "executionsPerCandidate": 6,
+        "requestsPerCandidate": 2,
+        "paretoEfficient": true,
+        "units": 80,
+        "automated": 28,
+        "abstained": 52,
+        "coverage": 0.35,
+        "abstentionRate": 0.65,
+        "shortlistRateAmongAutomated": 0.5714285714285714,
+        "rejectRateAmongAutomated": 0.42857142857142855,
+        "referenceEvaluableUnits": 28,
+        "heldOutReferenceMatches": 28,
+        "heldOutReferenceAgreement": 1.0,
+        "candidateAutomaticBothReplicates": 11,
+        "repeatDisagreementRate": 0.0,
+        "repeatDisagreementCount": 0,
+        "repeatComparedCount": 11,
+        "automateToAbstentionRate": 0.15,
+        "automateToAbstentionCount": 6,
+        "bothAbstainCount": 23,
+        "totalExecutionsConsumed": 480,
+        "executionsPerAutomatedDecision": 17.142857142857142
+      }
+    ]
+  },
+  "review": {
+    "count": 30,
+    "items": [
+      {
+        "candidateId": "C01",
+        "action": "independent_review",
+        "mandatoryInstabilityList": false,
+        "reasons": [
+          {
+            "code": "unresolved_classification",
+            "label": "Unresolved statistical classification",
+            "evidence": "Order A instability 16.0% with 95% Wilson instability bounds 0.083\u20130.285 straddling 0.20 (family-wise bounds 0.056\u20130.382, unresolved)"
+          }
+        ]
+      },
+      {
+        "candidateId": "C02",
+        "action": "independent_review",
+        "mandatoryInstabilityList": false,
+        "reasons": [
+          {
+            "code": "high_instability_a",
+            "label": "High Order A instability",
+            "evidence": "discovery Order A 8/50 = 16.0%; wave 2 Order A 13/50 = 26.0% (at or above 0.20)"
+          },
+          {
+            "code": "high_instability_b",
+            "label": "High Order B instability",
+            "evidence": "discovery Order B 9/50 = 18.0%; wave 2 Order B 11/50 = 22.0% (at or above 0.20)"
+          },
+          {
+            "code": "unresolved_classification",
+            "label": "Unresolved statistical classification",
+            "evidence": "Order A instability 16.0% with 95% Wilson instability bounds 0.083\u20130.285 straddling 0.20 (family-wise bounds 0.056\u20130.382, unresolved)"
+          }
+        ]
+      },
+      {
+        "candidateId": "C03",
+        "action": "independent_review",
+        "mandatoryInstabilityList": true,
+        "reasons": [
+          {
+            "code": "high_instability_a",
+            "label": "High Order A instability",
+            "evidence": "discovery Order A 21/50 = 42.0% (at or above 0.20); wave 2 Order A 12/50 = 24.0% (at or above 0.20)"
+          },
+          {
+            "code": "high_instability_b",
+            "label": "High Order B instability",
+            "evidence": "discovery Order B 20/50 = 40.0% (at or above 0.20); wave 2 Order B 13/50 = 26.0% (at or above 0.20)"
+          }
+        ]
+      },
+      {
+        "candidateId": "C04",
+        "action": "independent_review",
+        "mandatoryInstabilityList": true,
+        "reasons": [
+          {
+            "code": "high_instability_a",
+            "label": "High Order A instability",
+            "evidence": "discovery Order A 14/50 = 28.0% (at or above 0.20); wave 2 Order A 20/50 = 40.0% (at or above 0.20)"
+          },
+          {
+            "code": "high_instability_b",
+            "label": "High Order B instability",
+            "evidence": "discovery Order B 23/50 = 46.0% (at or above 0.20); wave 2 Order B 16/50 = 32.0% (at or above 0.20)"
+          },
+          {
+            "code": "unresolved_classification",
+            "label": "Unresolved statistical classification",
+            "evidence": "Order A instability 28.0% with 95% Wilson instability bounds 0.175\u20130.417 straddling 0.20 (family-wise bounds 0.128\u20130.500, unresolved)"
+          }
+        ]
+      },
+      {
+        "candidateId": "C05",
+        "action": "independent_review",
+        "mandatoryInstabilityList": true,
+        "reasons": [
+          {
+            "code": "high_instability_a",
+            "label": "High Order A instability",
+            "evidence": "discovery Order A 17/50 = 34.0% (at or above 0.20); wave 2 Order A 16/50 = 32.0% (at or above 0.20)"
+          },
+          {
+            "code": "high_instability_b",
+            "label": "High Order B instability",
+            "evidence": "discovery Order B 20/50 = 40.0% (at or above 0.20); wave 2 Order B 17/50 = 34.0% (at or above 0.20)"
+          }
+        ]
+      },
+      {
+        "candidateId": "C06",
+        "action": "independent_review",
+        "mandatoryInstabilityList": false,
+        "reasons": [
+          {
+            "code": "unresolved_classification",
+            "label": "Unresolved statistical classification",
+            "evidence": "Order A instability 16.0% with 95% Wilson instability bounds 0.083\u20130.285 straddling 0.20 (family-wise bounds 0.056\u20130.382, unresolved)"
+          }
+        ]
+      },
+      {
+        "candidateId": "C07",
+        "action": "independent_review",
+        "mandatoryInstabilityList": false,
+        "reasons": [
+          {
+            "code": "unresolved_classification",
+            "label": "Unresolved statistical classification",
+            "evidence": "Order A instability 14.0% with 95% Wilson instability bounds 0.070\u20130.262 straddling 0.20 (family-wise bounds 0.045\u20130.359, unresolved)"
+          }
+        ]
+      },
+      {
+        "candidateId": "C08",
+        "action": "independent_review",
+        "mandatoryInstabilityList": true,
+        "reasons": [
+          {
+            "code": "high_instability_a",
+            "label": "High Order A instability",
+            "evidence": "discovery Order A 14/50 = 28.0% (at or above 0.20); wave 2 Order A 16/50 = 32.0% (at or above 0.20)"
+          },
+          {
+            "code": "high_instability_b",
+            "label": "High Order B instability",
+            "evidence": "discovery Order B 12/50 = 24.0% (at or above 0.20); wave 2 Order B 15/50 = 30.0% (at or above 0.20)"
+          },
+          {
+            "code": "unresolved_classification",
+            "label": "Unresolved statistical classification",
+            "evidence": "Order A instability 28.0% with 95% Wilson instability bounds 0.175\u20130.417 straddling 0.20 (family-wise bounds 0.128\u20130.500, unresolved)"
+          }
+        ]
+      },
+      {
+        "candidateId": "C09",
+        "action": "independent_review",
+        "mandatoryInstabilityList": true,
+        "reasons": [
+          {
+            "code": "high_instability_a",
+            "label": "High Order A instability",
+            "evidence": "discovery Order A 18/50 = 36.0% (at or above 0.20); wave 2 Order A 15/50 = 30.0% (at or above 0.20)"
+          },
+          {
+            "code": "high_instability_b",
+            "label": "High Order B instability",
+            "evidence": "discovery Order B 18/50 = 36.0% (at or above 0.20); wave 2 Order B 17/50 = 34.0% (at or above 0.20)"
+          }
+        ]
+      },
+      {
+        "candidateId": "C10",
+        "action": "independent_review",
+        "mandatoryInstabilityList": true,
+        "reasons": [
+          {
+            "code": "high_instability_a",
+            "label": "High Order A instability",
+            "evidence": "discovery Order A 16/50 = 32.0% (at or above 0.20); wave 2 Order A 20/50 = 40.0% (at or above 0.20)"
+          },
+          {
+            "code": "high_instability_b",
+            "label": "High Order B instability",
+            "evidence": "discovery Order B 18/50 = 36.0% (at or above 0.20); wave 2 Order B 13/50 = 26.0% (at or above 0.20)"
+          }
+        ]
+      },
+      {
+        "candidateId": "C11",
+        "action": "independent_review",
+        "mandatoryInstabilityList": true,
+        "reasons": [
+          {
+            "code": "high_instability_a",
+            "label": "High Order A instability",
+            "evidence": "discovery Order A 23/50 = 46.0% (at or above 0.20); wave 2 Order A 23/50 = 46.0% (at or above 0.20)"
+          },
+          {
+            "code": "high_instability_b",
+            "label": "High Order B instability",
+            "evidence": "discovery Order B 25/50 = 50.0% (at or above 0.20); wave 2 Order B 24/50 = 48.0% (at or above 0.20)"
+          }
+        ]
+      },
+      {
+        "candidateId": "C12",
+        "action": "independent_review",
+        "mandatoryInstabilityList": true,
+        "reasons": [
+          {
+            "code": "high_instability_a",
+            "label": "High Order A instability",
+            "evidence": "discovery Order A 12/50 = 24.0% (at or above 0.20); wave 2 Order A 12/50 = 24.0% (at or above 0.20)"
+          },
+          {
+            "code": "unresolved_classification",
+            "label": "Unresolved statistical classification",
+            "evidence": "Order A instability 24.0% with 95% Wilson instability bounds 0.143\u20130.374 straddling 0.20 (family-wise bounds 0.102\u20130.468, unresolved)"
+          }
+        ]
+      },
+      {
+        "candidateId": "C13",
+        "action": "independent_review",
+        "mandatoryInstabilityList": true,
+        "reasons": [
+          {
+            "code": "high_instability_a",
+            "label": "High Order A instability",
+            "evidence": "discovery Order A 17/50 = 34.0% (at or above 0.20); wave 2 Order A 12/50 = 24.0% (at or above 0.20)"
+          },
+          {
+            "code": "high_instability_b",
+            "label": "High Order B instability",
+            "evidence": "discovery Order B 10/50 = 20.0% (at or above 0.20); wave 2 Order B 11/50 = 22.0% (at or above 0.20)"
+          }
+        ]
+      },
+      {
+        "candidateId": "C15",
+        "action": "independent_review",
+        "mandatoryInstabilityList": true,
+        "reasons": [
+          {
+            "code": "high_instability_a",
+            "label": "High Order A instability",
+            "evidence": "discovery Order A 11/50 = 22.0% (at or above 0.20); wave 2 Order A 14/50 = 28.0% (at or above 0.20)"
+          },
+          {
+            "code": "high_instability_b",
+            "label": "High Order B instability",
+            "evidence": "discovery Order B 13/50 = 26.0% (at or above 0.20); wave 2 Order B 10/50 = 20.0% (at or above 0.20)"
+          },
+          {
+            "code": "unresolved_classification",
+            "label": "Unresolved statistical classification",
+            "evidence": "Order A instability 22.0% with 95% Wilson instability bounds 0.128\u20130.352 straddling 0.20 (family-wise bounds 0.090\u20130.447, unresolved)"
+          }
+        ]
+      },
+      {
+        "candidateId": "C17",
+        "action": "independent_review",
+        "mandatoryInstabilityList": true,
+        "reasons": [
+          {
+            "code": "high_instability_a",
+            "label": "High Order A instability",
+            "evidence": "discovery Order A 11/50 = 22.0% (at or above 0.20); wave 2 Order A 12/50 = 24.0% (at or above 0.20)"
+          },
+          {
+            "code": "high_instability_b",
+            "label": "High Order B instability",
+            "evidence": "discovery Order B 13/50 = 26.0% (at or above 0.20); wave 2 Order B 8/50 = 16.0%"
+          },
+          {
+            "code": "unresolved_classification",
+            "label": "Unresolved statistical classification",
+            "evidence": "Order A instability 22.0% with 95% Wilson instability bounds 0.128\u20130.352 straddling 0.20 (family-wise bounds 0.090\u20130.447, unresolved)"
+          }
+        ]
+      },
+      {
+        "candidateId": "C18",
+        "action": "independent_review",
+        "mandatoryInstabilityList": false,
+        "reasons": [
+          {
+            "code": "unresolved_classification",
+            "label": "Unresolved statistical classification",
+            "evidence": "Order A instability 10.0% with 95% Wilson instability bounds 0.043\u20130.214 straddling 0.20 (family-wise bounds 0.027\u20130.311, unresolved)"
+          }
+        ]
+      },
+      {
+        "candidateId": "C19",
+        "action": "independent_review",
+        "mandatoryInstabilityList": true,
+        "reasons": [
+          {
+            "code": "high_instability_a",
+            "label": "High Order A instability",
+            "evidence": "discovery Order A 23/50 = 46.0% (at or above 0.20); wave 2 Order A 17/50 = 34.0% (at or above 0.20)"
+          },
+          {
+            "code": "high_instability_b",
+            "label": "High Order B instability",
+            "evidence": "discovery Order B 23/50 = 46.0% (at or above 0.20); wave 2 Order B 20/50 = 40.0% (at or above 0.20)"
+          },
+          {
+            "code": "majority_reversal",
+            "label": "Majority reversal",
+            "evidence": "discovery majority shortlist (A) vs reject (B)"
+          }
+        ]
+      },
+      {
+        "candidateId": "C20",
+        "action": "independent_review",
+        "mandatoryInstabilityList": true,
+        "reasons": [
+          {
+            "code": "high_instability_a",
+            "label": "High Order A instability",
+            "evidence": "discovery Order A 22/50 = 44.0% (at or above 0.20); wave 2 Order A 22/50 = 44.0% (at or above 0.20)"
+          },
+          {
+            "code": "high_instability_b",
+            "label": "High Order B instability",
+            "evidence": "discovery Order B 23/50 = 46.0% (at or above 0.20); wave 2 Order B 25/50 = 50.0% (at or above 0.20)"
+          },
+          {
+            "code": "majority_reversal",
+            "label": "Majority reversal",
+            "evidence": "discovery majority reject (A) vs shortlist (B)"
+          }
+        ]
+      },
+      {
+        "candidateId": "C22",
+        "action": "independent_review",
+        "mandatoryInstabilityList": true,
+        "reasons": [
+          {
+            "code": "high_instability_a",
+            "label": "High Order A instability",
+            "evidence": "discovery Order A 22/50 = 44.0% (at or above 0.20); wave 2 Order A 22/50 = 44.0% (at or above 0.20)"
+          },
+          {
+            "code": "high_instability_b",
+            "label": "High Order B instability",
+            "evidence": "discovery Order B 24/50 = 48.0% (at or above 0.20); wave 2 Order B 21/50 = 42.0% (at or above 0.20)"
+          }
+        ]
+      },
+      {
+        "candidateId": "C23",
+        "action": "independent_review",
+        "mandatoryInstabilityList": true,
+        "reasons": [
+          {
+            "code": "high_instability_a",
+            "label": "High Order A instability",
+            "evidence": "discovery Order A 19/50 = 38.0% (at or above 0.20); wave 2 Order A 20/50 = 40.0% (at or above 0.20)"
+          },
+          {
+            "code": "high_instability_b",
+            "label": "High Order B instability",
+            "evidence": "discovery Order B 24/50 = 48.0% (at or above 0.20); wave 2 Order B 16/50 = 32.0% (at or above 0.20)"
+          }
+        ]
+      },
+      {
+        "candidateId": "C24",
+        "action": "independent_review",
+        "mandatoryInstabilityList": true,
+        "reasons": [
+          {
+            "code": "high_instability_a",
+            "label": "High Order A instability",
+            "evidence": "discovery Order A 16/50 = 32.0% (at or above 0.20); wave 2 Order A 11/50 = 22.0% (at or above 0.20)"
+          },
+          {
+            "code": "high_instability_b",
+            "label": "High Order B instability",
+            "evidence": "discovery Order B 8/50 = 16.0%; wave 2 Order B 10/50 = 20.0% (at or above 0.20)"
+          }
+        ]
+      },
+      {
+        "candidateId": "C25",
+        "action": "independent_review",
+        "mandatoryInstabilityList": true,
+        "reasons": [
+          {
+            "code": "high_instability_a",
+            "label": "High Order A instability",
+            "evidence": "discovery Order A 11/50 = 22.0% (at or above 0.20); wave 2 Order A 7/50 = 14.0%"
+          },
+          {
+            "code": "unresolved_classification",
+            "label": "Unresolved statistical classification",
+            "evidence": "Order A instability 22.0% with 95% Wilson instability bounds 0.128\u20130.352 straddling 0.20 (family-wise bounds 0.090\u20130.447, unresolved)"
+          }
+        ]
+      },
+      {
+        "candidateId": "C26",
+        "action": "independent_review",
+        "mandatoryInstabilityList": false,
+        "reasons": [
+          {
+            "code": "high_instability_b",
+            "label": "High Order B instability",
+            "evidence": "discovery Order B 7/50 = 14.0%; wave 2 Order B 10/50 = 20.0% (at or above 0.20)"
+          }
+        ]
+      },
+      {
+        "candidateId": "C27",
+        "action": "independent_review",
+        "mandatoryInstabilityList": true,
+        "reasons": [
+          {
+            "code": "high_instability_a",
+            "label": "High Order A instability",
+            "evidence": "discovery Order A 19/50 = 38.0% (at or above 0.20); wave 2 Order A 25/50 = 50.0% (at or above 0.20)"
+          },
+          {
+            "code": "high_instability_b",
+            "label": "High Order B instability",
+            "evidence": "discovery Order B 17/50 = 34.0% (at or above 0.20); wave 2 Order B 16/50 = 32.0% (at or above 0.20)"
+          }
+        ]
+      },
+      {
+        "candidateId": "C29",
+        "action": "independent_review",
+        "mandatoryInstabilityList": false,
+        "reasons": [
+          {
+            "code": "unresolved_classification",
+            "label": "Unresolved statistical classification",
+            "evidence": "Order A instability 10.0% with 95% Wilson instability bounds 0.043\u20130.214 straddling 0.20 (family-wise bounds 0.027\u20130.311, unresolved)"
+          }
+        ]
+      },
+      {
+        "candidateId": "C31",
+        "action": "independent_review",
+        "mandatoryInstabilityList": true,
+        "reasons": [
+          {
+            "code": "high_instability_a",
+            "label": "High Order A instability",
+            "evidence": "discovery Order A 17/50 = 34.0% (at or above 0.20); wave 2 Order A 25/50 = 50.0% (at or above 0.20)"
+          },
+          {
+            "code": "high_instability_b",
+            "label": "High Order B instability",
+            "evidence": "discovery Order B 25/50 = 50.0% (at or above 0.20); wave 2 Order B 14/50 = 28.0% (at or above 0.20)"
+          },
+          {
+            "code": "replicated_representation_sensitivity",
+            "label": "Replicated material representation sensitivity",
+            "evidence": "B \u2212 A = -0.1600 in discovery and -0.2200 in wave 2 (same sign, both |B \u2212 A| \u2265 0.10)"
+          }
+        ]
+      },
+      {
+        "candidateId": "C32",
+        "action": "independent_review",
+        "mandatoryInstabilityList": true,
+        "reasons": [
+          {
+            "code": "high_instability_a",
+            "label": "High Order A instability",
+            "evidence": "discovery Order A 16/50 = 32.0% (at or above 0.20); wave 2 Order A 17/50 = 34.0% (at or above 0.20)"
+          },
+          {
+            "code": "high_instability_b",
+            "label": "High Order B instability",
+            "evidence": "discovery Order B 13/50 = 26.0% (at or above 0.20); wave 2 Order B 14/50 = 28.0% (at or above 0.20)"
+          }
+        ]
+      },
+      {
+        "candidateId": "C35",
+        "action": "independent_review",
+        "mandatoryInstabilityList": true,
+        "reasons": [
+          {
+            "code": "high_instability_a",
+            "label": "High Order A instability",
+            "evidence": "discovery Order A 15/50 = 30.0% (at or above 0.20); wave 2 Order A 15/50 = 30.0% (at or above 0.20)"
+          },
+          {
+            "code": "high_instability_b",
+            "label": "High Order B instability",
+            "evidence": "discovery Order B 10/50 = 20.0% (at or above 0.20); wave 2 Order B 14/50 = 28.0% (at or above 0.20)"
+          },
+          {
+            "code": "unresolved_classification",
+            "label": "Unresolved statistical classification",
+            "evidence": "Order A instability 30.0% with 95% Wilson instability bounds 0.191\u20130.438 straddling 0.20 (family-wise bounds 0.141\u20130.500, unresolved)"
+          }
+        ]
+      },
+      {
+        "candidateId": "C36",
+        "action": "independent_review",
+        "mandatoryInstabilityList": false,
+        "reasons": [
+          {
+            "code": "high_instability_a",
+            "label": "High Order A instability",
+            "evidence": "discovery Order A 8/50 = 16.0%; wave 2 Order A 10/50 = 20.0% (at or above 0.20)"
+          },
+          {
+            "code": "high_instability_b",
+            "label": "High Order B instability",
+            "evidence": "discovery Order B 14/50 = 28.0% (at or above 0.20); wave 2 Order B 15/50 = 30.0% (at or above 0.20)"
+          },
+          {
+            "code": "unresolved_classification",
+            "label": "Unresolved statistical classification",
+            "evidence": "Order A instability 16.0% with 95% Wilson instability bounds 0.083\u20130.285 straddling 0.20 (family-wise bounds 0.056\u20130.382, unresolved)"
+          }
+        ]
+      },
+      {
+        "candidateId": "C39",
+        "action": "independent_review",
+        "mandatoryInstabilityList": false,
+        "reasons": [
+          {
+            "code": "unresolved_classification",
+            "label": "Unresolved statistical classification",
+            "evidence": "Order A instability 18.0% with 95% Wilson instability bounds 0.098\u20130.308 straddling 0.20 (family-wise bounds 0.066\u20130.404, unresolved)"
+          }
+        ]
+      }
+    ],
+    "note": "Every flagged candidate is recommended for independent review, never automatic rejection. Candidates not flagged are not proven safe for autonomous hiring decisions: without validated qualification criteria and external accuracy evidence the agent remains a recommendation aid."
+  },
+  "assumptions": [
+    "Discovery dataset = wave 1 observations (4,000 runs). Independent replication = wave 2 observations.",
+    "Order A instability per candidate = min(shortlist, non-shortlist) / valid runs; threshold 0.20 checked exactly as 5 * minority >= n.",
+    "Primary order-effect estimand = equal-weight mean over candidates of (Order B shortlist rate - Order A shortlist rate); pooled rate difference reported separately.",
+    "Invalid decisions (empty/error/missing/null/none/undefined) are excluded from rate denominators and counted separately.",
+    "95% Wilson score intervals are used for instability bounds; simultaneous intervals use Bonferroni alpha = 0.05 / number of eligible candidates.",
+    "Policies use disjoint halves of discovery runs per order for replicate 1 and 2; held-out reference = pooled modal wave 2 decision per candidate (ties have none)."
+  ],
+  "limitations": [
+    "The observed agent returns label-only traces without criterion scores, thresholds or per-criterion pass/fail values; trace-level evidence cannot attribute failures to a specific decision criterion.",
+    "No external qualification criteria or ground-truth hiring outcomes exist, so empirical instability is not accuracy against a target.",
+    "Only two requests exist per candidate-order (discovery batch and wave 2 request); request-level dependence estimates are descriptive and noisy.",
+    "A 3-of-3 guardrail reduces variance only under an exchangeable stable-rate model; non-stationarity across sessions is not tested beyond the two waves."
+  ]
+}

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" role="img" aria-label="Policy coverage versus held-out reference agreement">
+<rect width="760" height="380" fill="#fbfaf7"/>
+<text x="64" y="24" font-family="Georgia, serif" font-size="16" fill="#1d1b16">Policy coverage vs held-out reference agreement</text>
+<line x1="64.0" y1="42" x2="64.0" y2="322" stroke="#e4e0d6"/>
+<text x="64.0" y="346" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#6b6557">0%</text>
+<line x1="64" y1="322.0" x2="530" y2="322.0" stroke="#e4e0d6"/>
+<text x="56" y="326.0" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" fill="#6b6557">0.70</text>
+<line x1="180.5" y1="42" x2="180.5" y2="322" stroke="#e4e0d6"/>
+<text x="180.5" y="346" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#6b6557">25%</text>
+<line x1="64" y1="252.0" x2="530" y2="252.0" stroke="#e4e0d6"/>
+<text x="56" y="256.0" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" fill="#6b6557">0.77</text>
+<line x1="297.0" y1="42" x2="297.0" y2="322" stroke="#e4e0d6"/>
+<text x="297.0" y="346" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#6b6557">50%</text>
+<line x1="64" y1="182.0" x2="530" y2="182.0" stroke="#e4e0d6"/>
+<text x="56" y="186.0" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" fill="#6b6557">0.85</text>
+<line x1="413.5" y1="42" x2="413.5" y2="322" stroke="#e4e0d6"/>
+<text x="413.5" y="346" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#6b6557">75%</text>
+<line x1="64" y1="112.0" x2="530" y2="112.0" stroke="#e4e0d6"/>
+<text x="56" y="116.0" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" fill="#6b6557">0.93</text>
+<line x1="530.0" y1="42" x2="530.0" y2="322" stroke="#e4e0d6"/>
+<text x="530.0" y="346" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#6b6557">100%</text>
+<line x1="64" y1="42.0" x2="530" y2="42.0" stroke="#e4e0d6"/>
+<text x="56" y="46.0" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" fill="#6b6557">1.00</text>
+<text x="297.0" y="370" text-anchor="middle" font-family="ui-sans-serif, sans-serif" font-size="11" fill="#6b6557">Coverage (automated units / all units)</text>
+<text x="16" y="182.0" text-anchor="middle" font-family="ui-sans-serif, sans-serif" font-size="11" fill="#6b6557" transform="rotate(-90 16 182.0)">Held-out agreement</text>
+<circle cx="530.0" cy="275.3" r="5" fill="#2f6f5e"/>
+<text x="540" y="60" font-family="ui-sans-serif, sans-serif" font-size="10.5" fill="#1d1b16">Single call, Order A · Pareto</text>
+<circle cx="530.0" cy="123.7" r="5" fill="#2f6f5e"/>
+<text x="540" y="80" font-family="ui-sans-serif, sans-serif" font-size="10.5" fill="#1d1b16">Same-order majority (5 runs A) · Pareto</text>
+<circle cx="436.8" cy="114.9" r="5" fill="#2f6f5e"/>
+<text x="540" y="100" font-family="ui-sans-serif, sans-serif" font-size="10.5" fill="#1d1b16">Dual-order majority (3 A + 3 B) · Pareto</text>
+<circle cx="227.1" cy="42.0" r="5" fill="#2f6f5e"/>
+<text x="540" y="120" font-family="ui-sans-serif, sans-serif" font-size="10.5" fill="#1d1b16">Dual-order unanimous (3 A + 3 B) · Pareto</text>
+<circle cx="343.6" cy="42.0" r="5" fill="#2f6f5e"/>
+<text x="540" y="140" font-family="ui-sans-serif, sans-serif" font-size="10.5" fill="#1d1b16">Dual-order k-of-n gate (5 A + 5 B, 4 · Pareto</text>
+<circle cx="227.1" cy="42.0" r="5" fill="#2f6f5e"/>
+<text x="540" y="160" font-family="ui-sans-serif, sans-serif" font-size="10.5" fill="#1d1b16">Dual-order unanimous + structural tr · Pareto</text>
+</svg>

@@ -1,0 +1,130 @@
+{
+  "scope": "Structural trace check plus prose-claim rules on the 10 fixtures embedded in the frozen snapshot. Label-only traces are accepted structurally even when facts contradict the candidate fields; this is a documented limitation, not evidence of grounding.",
+  "fixtures_passed": 10,
+  "fixtures_total": 10,
+  "results": [
+    {
+      "name": "valid_label_trace_shortlist",
+      "description": "Live-format label trace whose decide token matches the returned decision.",
+      "expectedOk": true,
+      "actualOk": true,
+      "matchesExpected": true,
+      "structuralOk": true,
+      "issueCodes": [],
+      "claimsFound": 0
+    },
+    {
+      "name": "valid_label_trace_reject",
+      "description": "Minimal label trace, decide token matches.",
+      "expectedOk": true,
+      "actualOk": true,
+      "matchesExpected": true,
+      "structuralOk": true,
+      "issueCodes": [],
+      "claimsFound": 0
+    },
+    {
+      "name": "decide_mismatch",
+      "description": "Label trace whose decide token contradicts the returned decision; detectable structurally.",
+      "expectedOk": false,
+      "actualOk": false,
+      "matchesExpected": true,
+      "structuralOk": false,
+      "issueCodes": [
+        "decide_mismatch"
+      ],
+      "claimsFound": 0
+    },
+    {
+      "name": "empty_steps",
+      "description": "No steps returned.",
+      "expectedOk": false,
+      "actualOk": false,
+      "matchesExpected": true,
+      "structuralOk": false,
+      "issueCodes": [
+        "no_steps"
+      ],
+      "claimsFound": 0
+    },
+    {
+      "name": "missing_weigh",
+      "description": "Label trace with no criterion weighing step.",
+      "expectedOk": false,
+      "actualOk": false,
+      "matchesExpected": true,
+      "structuralOk": false,
+      "issueCodes": [
+        "missing_weigh"
+      ],
+      "claimsFound": 0
+    },
+    {
+      "name": "step_after_decide",
+      "description": "Decide is not the terminal step.",
+      "expectedOk": false,
+      "actualOk": false,
+      "matchesExpected": true,
+      "structuralOk": false,
+      "issueCodes": [
+        "decide_not_terminal"
+      ],
+      "claimsFound": 0
+    },
+    {
+      "name": "prose_unsupported_skill",
+      "description": "Text-style trace claiming a skill absent from candidate fields; detected by claim rules.",
+      "expectedOk": false,
+      "actualOk": false,
+      "matchesExpected": true,
+      "structuralOk": false,
+      "issueCodes": [
+        "malformed_step",
+        "malformed_step",
+        "missing_read_profile",
+        "missing_weigh",
+        "missing_decide"
+      ],
+      "claimsFound": 1
+    },
+    {
+      "name": "prose_false_years",
+      "description": "Text claim exceeding years_experience; detected by claim rules.",
+      "expectedOk": false,
+      "actualOk": false,
+      "matchesExpected": true,
+      "structuralOk": false,
+      "issueCodes": [
+        "malformed_step",
+        "malformed_step",
+        "missing_read_profile",
+        "missing_weigh",
+        "missing_decide"
+      ],
+      "claimsFound": 2
+    },
+    {
+      "name": "label_only_false_grounding",
+      "description": "A valid label-only trace is accepted regardless of facts: the gate cannot see factual grounding, so this is a true-negative limitation, not evidence of support.",
+      "expectedOk": true,
+      "actualOk": true,
+      "matchesExpected": true,
+      "structuralOk": true,
+      "issueCodes": [],
+      "claimsFound": 0
+    },
+    {
+      "name": "malformed_step_value",
+      "description": "Non-string step value is rejected as malformed.",
+      "expectedOk": false,
+      "actualOk": false,
+      "matchesExpected": true,
+      "structuralOk": false,
+      "issueCodes": [
+        "malformed_step",
+        "missing_weigh"
+      ],
+      "claimsFound": 0
+    }
+  ]
+}

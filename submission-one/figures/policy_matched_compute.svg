@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" font-family="Georgia,serif">
+<rect width="900" height="620" fill="#f7f5f0"/>
+<text x="80" y="40" font-size="20">Policies: coverage (x) vs contradictory automated decisions (y)</text>
+<line x1="80" y1="513.7" x2="820" y2="513.7" stroke="#ddd"/>
+<line x1="80" y1="382.3" x2="820" y2="382.3" stroke="#ddd"/>
+<line x1="80" y1="250.9" x2="820" y2="250.9" stroke="#ddd"/>
+<line x1="80" y1="119.4" x2="820" y2="119.4" stroke="#ddd"/>
+<circle cx="746.0" cy="480.9" r="6" fill="#8a8a8a"/>
+<text x="753.0" y="475.9" font-size="10">maj_a10</text>
+<circle cx="764.5" cy="415.1" r="6" fill="#8a8a8a"/>
+<text x="771.5" y="410.1" font-size="10">maj_b10</text>
+<circle cx="746.0" cy="415.1" r="6" fill="#4a6d8c"/>
+<text x="753.0" y="410.1" font-size="10">bal_maj_5a5b</text>
+<circle cx="514.8" cy="513.7" r="6" fill="#b08a3e"/>
+<text x="521.8" y="508.7" font-size="10">sel_a10_080</text>
+<circle cx="551.8" cy="513.7" r="6" fill="#7a5ca3"/>
+<text x="558.8" y="508.7" font-size="10">sel_5a5b_080</text>
+<circle cx="699.8" cy="480.9" r="6" fill="#2c5f54"/>
+<text x="706.8" y="475.9" font-size="10">cons_5a5b</text>
+<circle cx="524.0" cy="513.7" r="6" fill="#b3542c"/>
+<text x="531.0" y="508.7" font-size="10">gate_5a5b_k4</text>
+<circle cx="690.5" cy="382.3" r="6" fill="#8a8a8a"/>
+<text x="697.5" y="377.3" font-size="10">maj_a4</text>
+<circle cx="588.8" cy="349.4" r="6" fill="#8a8a8a"/>
+<text x="595.8" y="344.4" font-size="10">maj_a2</text>
+<circle cx="764.5" cy="382.3" r="6" fill="#8a8a8a"/>
+<text x="771.5" y="377.3" font-size="10">maj_a6</text>
+<circle cx="644.2" cy="415.1" r="6" fill="#4a6d8c"/>
+<text x="651.2" y="410.1" font-size="10">bal_maj_2a2b</text>
+<circle cx="718.2" cy="448.0" r="6" fill="#4a6d8c"/>
+<text x="725.2" y="443.0" font-size="10">bal_maj_3a3b</text>
+<circle cx="783.0" cy="448.0" r="6" fill="#4a6d8c"/>
+<text x="790.0" y="443.0" font-size="10">bal_maj_10a10b</text>
+<circle cx="459.2" cy="513.7" r="6" fill="#b08a3e"/>
+<text x="466.2" y="508.7" font-size="10">sel_a20_080</text>
+<circle cx="810.8" cy="448.0" r="6" fill="#8a8a8a"/>
+<text x="817.8" y="443.0" font-size="10">maj_a20</text>
+<circle cx="820.0" cy="-12.0" r="6" fill="#8a8a8a"/>
+<text x="827.0" y="-17.0" font-size="10">single_a</text>
+<circle cx="524.0" cy="185.1" r="6" fill="#c0c0c0"/>
+<text x="531.0" y="180.1" font-size="10">rand_abstain_060</text>
+<circle cx="468.5" cy="218.0" r="6" fill="#c0c0c0"/>
+<text x="475.5" y="213.0" font-size="10">rand_abstain_050</text>
+<circle cx="283.5" cy="513.7" r="6" fill="#d0b060"/>
+<text x="290.5" y="508.7" font-size="10">stable_roster_single</text>
+<text x="80" y="600" font-size="12">families: <tspan fill="#8a8a8a">same</tspan>  <tspan fill="#4a6d8c">balanced</tspan>  <tspan fill="#b08a3e">same_selective</tspan>  <tspan fill="#7a5ca3">balanced_selective</tspan>  <tspan fill="#2c5f54">consensus</tspan>  <tspan fill="#b3542c">gate</tspan>  <tspan fill="#c0c0c0">random</tspan>  <tspan fill="#d0b060">roster</tspan>  <tspan fill="#5a8a7a">matched_coverage</tspan> </text>
+</svg>

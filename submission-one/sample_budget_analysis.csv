@@ -1,0 +1,6 @@
+runs_per_order,n_candidates,mean_abs_error_pooled_overlapping,mean_abs_error_replication_disjoint,n_candidates_disjoint
+5,40,0.114750,0.119000,40
+10,40,0.073750,0.081000,40
+20,40,0.048750,0.063500,40
+30,40,0.048417,0.064000,40
+50,40,0.026750,0.050500,40

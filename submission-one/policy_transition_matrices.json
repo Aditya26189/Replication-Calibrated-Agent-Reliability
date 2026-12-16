@@ -1,0 +1,649 @@
+{
+  "states": [
+    "S",
+    "R",
+    "H"
+  ],
+  "note": "Counts and empirical probabilities of (replicate 1 state, replicate 2 state) per policy; two disjoint discovery halves per candidate.",
+  "policies": [
+    {
+      "id": "maj_a10",
+      "label": "Majority, 10 x Order A",
+      "units": 40,
+      "counts": {
+        "H->R": 2,
+        "H->S": 3,
+        "R->H": 2,
+        "R->R": 14,
+        "S->H": 1,
+        "S->R": 1,
+        "S->S": 17
+      },
+      "probabilities": {
+        "H->R": 0.05,
+        "H->S": 0.075,
+        "R->H": 0.05,
+        "R->R": 0.35,
+        "S->H": 0.025,
+        "S->R": 0.025,
+        "S->S": 0.425
+      }
+    },
+    {
+      "id": "maj_b10",
+      "label": "Majority, 10 x Order B",
+      "units": 40,
+      "counts": {
+        "H->S": 3,
+        "R->H": 1,
+        "R->R": 14,
+        "R->S": 1,
+        "S->H": 2,
+        "S->R": 2,
+        "S->S": 17
+      },
+      "probabilities": {
+        "H->S": 0.075,
+        "R->H": 0.025,
+        "R->R": 0.35,
+        "R->S": 0.025,
+        "S->H": 0.05,
+        "S->R": 0.05,
+        "S->S": 0.425
+      }
+    },
+    {
+      "id": "bal_maj_5a5b",
+      "label": "Pooled majority, 5 A + 5 B",
+      "units": 40,
+      "counts": {
+        "H->H": 2,
+        "H->R": 1,
+        "R->H": 2,
+        "R->R": 14,
+        "R->S": 2,
+        "S->H": 1,
+        "S->R": 1,
+        "S->S": 17
+      },
+      "probabilities": {
+        "H->H": 0.05,
+        "H->R": 0.025,
+        "R->H": 0.05,
+        "R->R": 0.35,
+        "R->S": 0.05,
+        "S->H": 0.025,
+        "S->R": 0.025,
+        "S->S": 0.425
+      }
+    },
+    {
+      "id": "sel_a10_080",
+      "label": "Selective same-order, 10 x A, >=80% majority",
+      "units": 40,
+      "counts": {
+        "H->H": 10,
+        "H->R": 1,
+        "H->S": 2,
+        "R->H": 4,
+        "R->R": 8,
+        "S->H": 6,
+        "S->S": 9
+      },
+      "probabilities": {
+        "H->H": 0.25,
+        "H->R": 0.025,
+        "H->S": 0.05,
+        "R->H": 0.1,
+        "R->R": 0.2,
+        "S->H": 0.15,
+        "S->S": 0.225
+      }
+    },
+    {
+      "id": "sel_5a5b_080",
+      "label": "Selective pooled, 5 A + 5 B, >=80% majority",
+      "units": 40,
+      "counts": {
+        "H->H": 7,
+        "H->R": 2,
+        "H->S": 1,
+        "R->H": 5,
+        "R->R": 8,
+        "S->H": 7,
+        "S->S": 10
+      },
+      "probabilities": {
+        "H->H": 0.175,
+        "H->R": 0.05,
+        "H->S": 0.025,
+        "R->H": 0.125,
+        "R->R": 0.2,
+        "S->H": 0.175,
+        "S->S": 0.25
+      }
+    },
+    {
+      "id": "cons_5a5b",
+      "label": "Separate-order consensus, 5 A + 5 B",
+      "units": 40,
+      "counts": {
+        "H->H": 4,
+        "H->R": 1,
+        "R->H": 2,
+        "R->R": 14,
+        "R->S": 1,
+        "S->H": 2,
+        "S->S": 16
+      },
+      "probabilities": {
+        "H->H": 0.1,
+        "H->R": 0.025,
+        "R->H": 0.05,
+        "R->R": 0.35,
+        "R->S": 0.025,
+        "S->H": 0.05,
+        "S->S": 0.4
+      }
+    },
+    {
+      "id": "gate_5a5b_k4",
+      "label": "Dual-order 4-of-5 gate, 5 A + 5 B",
+      "units": 40,
+      "counts": {
+        "H->H": 9,
+        "H->R": 2,
+        "H->S": 1,
+        "R->H": 5,
+        "R->R": 8,
+        "S->H": 6,
+        "S->S": 9
+      },
+      "probabilities": {
+        "H->H": 0.225,
+        "H->R": 0.05,
+        "H->S": 0.025,
+        "R->H": 0.125,
+        "R->R": 0.2,
+        "S->H": 0.15,
+        "S->S": 0.225
+      }
+    },
+    {
+      "id": "maj_a4",
+      "label": "Majority, 4 x Order A",
+      "units": 40,
+      "counts": {
+        "H->H": 4,
+        "H->S": 1,
+        "R->H": 2,
+        "R->R": 14,
+        "R->S": 3,
+        "S->H": 3,
+        "S->R": 1,
+        "S->S": 12
+      },
+      "probabilities": {
+        "H->H": 0.1,
+        "H->S": 0.025,
+        "R->H": 0.05,
+        "R->R": 0.35,
+        "R->S": 0.075,
+        "S->H": 0.075,
+        "S->R": 0.025,
+        "S->S": 0.3
+      }
+    },
+    {
+      "id": "maj_a2",
+      "label": "Majority, 2 x Order A",
+      "units": 40,
+      "counts": {
+        "H->H": 6,
+        "H->R": 3,
+        "H->S": 2,
+        "R->H": 5,
+        "R->R": 8,
+        "R->S": 3,
+        "S->H": 3,
+        "S->R": 2,
+        "S->S": 8
+      },
+      "probabilities": {
+        "H->H": 0.15,
+        "H->R": 0.075,
+        "H->S": 0.05,
+        "R->H": 0.125,
+        "R->R": 0.2,
+        "R->S": 0.075,
+        "S->H": 0.075,
+        "S->R": 0.05,
+        "S->S": 0.2
+      }
+    },
+    {
+      "id": "maj_a6",
+      "label": "Majority, 6 x Order A",
+      "units": 40,
+      "counts": {
+        "H->H": 1,
+        "H->R": 1,
+        "H->S": 1,
+        "R->H": 1,
+        "R->R": 16,
+        "R->S": 3,
+        "S->H": 1,
+        "S->R": 1,
+        "S->S": 15
+      },
+      "probabilities": {
+        "H->H": 0.025,
+        "H->R": 0.025,
+        "H->S": 0.025,
+        "R->H": 0.025,
+        "R->R": 0.4,
+        "R->S": 0.075,
+        "S->H": 0.025,
+        "S->R": 0.025,
+        "S->S": 0.375
+      }
+    },
+    {
+      "id": "bal_maj_2a2b",
+      "label": "Pooled majority, 2 A + 2 B",
+      "units": 40,
+      "counts": {
+        "H->H": 2,
+        "H->R": 4,
+        "H->S": 2,
+        "R->H": 4,
+        "R->R": 9,
+        "R->S": 2,
+        "S->H": 5,
+        "S->R": 1,
+        "S->S": 11
+      },
+      "probabilities": {
+        "H->H": 0.05,
+        "H->R": 0.1,
+        "H->S": 0.05,
+        "R->H": 0.1,
+        "R->R": 0.225,
+        "R->S": 0.05,
+        "S->H": 0.125,
+        "S->R": 0.025,
+        "S->S": 0.275
+      }
+    },
+    {
+      "id": "bal_maj_3a3b",
+      "label": "Pooled majority, 3 A + 3 B",
+      "units": 40,
+      "counts": {
+        "H->R": 2,
+        "H->S": 2,
+        "R->H": 5,
+        "R->R": 12,
+        "R->S": 2,
+        "S->H": 2,
+        "S->S": 15
+      },
+      "probabilities": {
+        "H->R": 0.05,
+        "H->S": 0.05,
+        "R->H": 0.125,
+        "R->R": 0.3,
+        "R->S": 0.05,
+        "S->H": 0.05,
+        "S->S": 0.375
+      }
+    },
+    {
+      "id": "bal_maj_10a10b",
+      "label": "Pooled majority, 10 A + 10 B",
+      "units": 40,
+      "counts": {
+        "H->S": 2,
+        "R->H": 1,
+        "R->R": 16,
+        "R->S": 1,
+        "S->H": 1,
+        "S->R": 1,
+        "S->S": 18
+      },
+      "probabilities": {
+        "H->S": 0.05,
+        "R->H": 0.025,
+        "R->R": 0.4,
+        "R->S": 0.025,
+        "S->H": 0.025,
+        "S->R": 0.025,
+        "S->S": 0.45
+      }
+    },
+    {
+      "id": "sel_a20_080",
+      "label": "Selective same-order, 20 x A, >=80% majority",
+      "units": 40,
+      "counts": {
+        "H->H": 16,
+        "H->R": 2,
+        "H->S": 1,
+        "R->H": 2,
+        "R->R": 8,
+        "S->H": 2,
+        "S->S": 9
+      },
+      "probabilities": {
+        "H->H": 0.4,
+        "H->R": 0.05,
+        "H->S": 0.025,
+        "R->H": 0.05,
+        "R->R": 0.2,
+        "S->H": 0.05,
+        "S->S": 0.225
+      }
+    },
+    {
+      "id": "maj_a20",
+      "label": "Majority, 20 x Order A",
+      "units": 40,
+      "counts": {
+        "H->S": 1,
+        "R->R": 17,
+        "R->S": 1,
+        "S->R": 1,
+        "S->S": 20
+      },
+      "probabilities": {
+        "H->S": 0.025,
+        "R->R": 0.425,
+        "R->S": 0.025,
+        "S->R": 0.025,
+        "S->S": 0.5
+      }
+    },
+    {
+      "id": "single_a",
+      "label": "Single call, Order A",
+      "units": 40,
+      "counts": {
+        "R->R": 13,
+        "R->S": 9,
+        "S->R": 7,
+        "S->S": 11
+      },
+      "probabilities": {
+        "R->R": 0.325,
+        "R->S": 0.225,
+        "S->R": 0.175,
+        "S->S": 0.275
+      }
+    },
+    {
+      "id": "rand_abstain_060",
+      "label": "Random abstention ~60% + single call",
+      "units": 40,
+      "counts": {
+        "H->H": 16,
+        "R->R": 7,
+        "R->S": 6,
+        "S->R": 4,
+        "S->S": 7
+      },
+      "probabilities": {
+        "H->H": 0.4,
+        "R->R": 0.175,
+        "R->S": 0.15,
+        "S->R": 0.1,
+        "S->S": 0.175
+      }
+    },
+    {
+      "id": "rand_abstain_050",
+      "label": "Random abstention ~50% + single call",
+      "units": 40,
+      "counts": {
+        "H->H": 19,
+        "R->R": 7,
+        "R->S": 5,
+        "S->R": 4,
+        "S->S": 5
+      },
+      "probabilities": {
+        "H->H": 0.475,
+        "R->R": 0.175,
+        "R->S": 0.125,
+        "S->R": 0.1,
+        "S->S": 0.125
+      }
+    },
+    {
+      "id": "stable_roster_single",
+      "label": "Fixed stable roster + single call",
+      "units": 40,
+      "counts": {
+        "H->H": 29,
+        "R->R": 6,
+        "S->S": 5
+      },
+      "probabilities": {
+        "H->H": 0.725,
+        "R->R": 0.15,
+        "S->S": 0.125
+      }
+    },
+    {
+      "id": "sel_5a5b_thr100_cov35",
+      "label": "sel_5a5b tuned thr=1.0 (discovery target 35%)",
+      "units": 40,
+      "counts": {
+        "H->H": 27,
+        "H->R": 1,
+        "R->H": 2,
+        "R->R": 3,
+        "S->H": 3,
+        "S->S": 4
+      },
+      "probabilities": {
+        "H->H": 0.675,
+        "H->R": 0.025,
+        "R->H": 0.05,
+        "R->R": 0.075,
+        "S->H": 0.075,
+        "S->S": 0.1
+      }
+    },
+    {
+      "id": "sel_5a5b_thr90_cov50",
+      "label": "sel_5a5b tuned thr=0.9 (discovery target 50%)",
+      "units": 40,
+      "counts": {
+        "H->H": 19,
+        "H->R": 3,
+        "H->S": 2,
+        "R->H": 1,
+        "R->R": 6,
+        "S->H": 3,
+        "S->S": 6
+      },
+      "probabilities": {
+        "H->H": 0.475,
+        "H->R": 0.075,
+        "H->S": 0.05,
+        "R->H": 0.025,
+        "R->R": 0.15,
+        "S->H": 0.075,
+        "S->S": 0.15
+      }
+    },
+    {
+      "id": "sel_5a5b_thr90_cov60",
+      "label": "sel_5a5b tuned thr=0.9 (discovery target 60%)",
+      "units": 40,
+      "counts": {
+        "H->H": 19,
+        "H->R": 3,
+        "H->S": 2,
+        "R->H": 1,
+        "R->R": 6,
+        "S->H": 3,
+        "S->S": 6
+      },
+      "probabilities": {
+        "H->H": 0.475,
+        "H->R": 0.075,
+        "H->S": 0.05,
+        "R->H": 0.025,
+        "R->R": 0.15,
+        "S->H": 0.075,
+        "S->S": 0.15
+      }
+    },
+    {
+      "id": "sel_5a5b_thr80_cov70",
+      "label": "sel_5a5b tuned thr=0.8 (discovery target 70%)",
+      "units": 40,
+      "counts": {
+        "H->H": 14,
+        "H->R": 2,
+        "H->S": 3,
+        "R->R": 10,
+        "S->H": 4,
+        "S->S": 7
+      },
+      "probabilities": {
+        "H->H": 0.35,
+        "H->R": 0.05,
+        "H->S": 0.075,
+        "R->R": 0.25,
+        "S->H": 0.1,
+        "S->S": 0.175
+      }
+    },
+    {
+      "id": "sel_5a5b_thr70_cov85",
+      "label": "sel_5a5b tuned thr=0.7 (discovery target 85%)",
+      "units": 40,
+      "counts": {
+        "H->H": 7,
+        "H->R": 1,
+        "H->S": 1,
+        "R->R": 13,
+        "R->S": 1,
+        "S->H": 1,
+        "S->S": 16
+      },
+      "probabilities": {
+        "H->H": 0.175,
+        "H->R": 0.025,
+        "H->S": 0.025,
+        "R->R": 0.325,
+        "R->S": 0.025,
+        "S->H": 0.025,
+        "S->S": 0.4
+      }
+    },
+    {
+      "id": "sel_a10_thr90_cov35",
+      "label": "sel_a10 tuned thr=0.9 (discovery target 35%)",
+      "units": 40,
+      "counts": {
+        "H->H": 21,
+        "H->R": 2,
+        "H->S": 3,
+        "R->R": 7,
+        "S->S": 7
+      },
+      "probabilities": {
+        "H->H": 0.525,
+        "H->R": 0.05,
+        "H->S": 0.075,
+        "R->R": 0.175,
+        "S->S": 0.175
+      }
+    },
+    {
+      "id": "sel_a10_thr90_cov50",
+      "label": "sel_a10 tuned thr=0.9 (discovery target 50%)",
+      "units": 40,
+      "counts": {
+        "H->H": 21,
+        "H->R": 2,
+        "H->S": 3,
+        "R->R": 7,
+        "S->S": 7
+      },
+      "probabilities": {
+        "H->H": 0.525,
+        "H->R": 0.05,
+        "H->S": 0.075,
+        "R->R": 0.175,
+        "S->S": 0.175
+      }
+    },
+    {
+      "id": "sel_a10_thr80_cov60",
+      "label": "sel_a10 tuned thr=0.8 (discovery target 60%)",
+      "units": 40,
+      "counts": {
+        "H->H": 12,
+        "H->R": 4,
+        "H->S": 4,
+        "R->R": 9,
+        "S->H": 1,
+        "S->S": 10
+      },
+      "probabilities": {
+        "H->H": 0.3,
+        "H->R": 0.1,
+        "H->S": 0.1,
+        "R->R": 0.225,
+        "S->H": 0.025,
+        "S->S": 0.25
+      }
+    },
+    {
+      "id": "sel_a10_thr80_cov70",
+      "label": "sel_a10 tuned thr=0.8 (discovery target 70%)",
+      "units": 40,
+      "counts": {
+        "H->H": 12,
+        "H->R": 4,
+        "H->S": 4,
+        "R->R": 9,
+        "S->H": 1,
+        "S->S": 10
+      },
+      "probabilities": {
+        "H->H": 0.3,
+        "H->R": 0.1,
+        "H->S": 0.1,
+        "R->R": 0.225,
+        "S->H": 0.025,
+        "S->S": 0.25
+      }
+    },
+    {
+      "id": "sel_a10_thr50_cov85",
+      "label": "sel_a10 tuned thr=0.5 (discovery target 85%)",
+      "units": 40,
+      "counts": {
+        "H->H": 1,
+        "H->R": 2,
+        "R->R": 15,
+        "R->S": 2,
+        "S->H": 1,
+        "S->S": 19
+      },
+      "probabilities": {
+        "H->H": 0.025,
+        "H->R": 0.05,
+        "R->R": 0.375,
+        "R->S": 0.05,
+        "S->H": 0.025,
+        "S->S": 0.475
+      }
+    }
+  ]
+}

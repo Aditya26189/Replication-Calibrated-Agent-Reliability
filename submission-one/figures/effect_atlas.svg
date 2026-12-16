@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="700" font-family="Georgia,serif">
+<rect width="900" height="700" fill="#f7f5f0"/>
+<text x="70" y="40" font-size="20">Order effect: discovery (x) vs replication (y)</text>
+<line x1="70.0" y1="350.0" x2="830.0" y2="350.0" stroke="#999" stroke-dasharray="4 3"/>
+<line x1="450.0" y1="630.0" x2="450.0" y2="70.0" stroke="#999" stroke-dasharray="4 3"/>
+<line x1="70.0" y1="630.0" x2="830.0" y2="70.0" stroke="#bbb"/>
+<circle cx="450.0" cy="366.0" r="5" fill="#2c5f54" fill-opacity="0.85"/>
+<circle cx="471.7" cy="382.0" r="5" fill="#b3542c" fill-opacity="0.85"/>
+<circle cx="471.7" cy="366.0" r="5" fill="#b3542c" fill-opacity="0.85"/>
+<circle cx="254.6" cy="286.0" r="5" fill="#b3542c" fill-opacity="0.85"/>
+<text x="262.6" y="280.0" font-size="12">C04</text>
+<circle cx="515.1" cy="334.0" r="5" fill="#2c5f54" fill-opacity="0.85"/>
+<circle cx="536.9" cy="318.0" r="5" fill="#2c5f54" fill-opacity="0.85"/>
+<circle cx="515.1" cy="350.0" r="5" fill="#b3542c" fill-opacity="0.85"/>
+<circle cx="493.4" cy="334.0" r="5" fill="#2c5f54" fill-opacity="0.85"/>
+<circle cx="450.0" cy="382.0" r="5" fill="#2c5f54" fill-opacity="0.85"/>
+<circle cx="406.6" cy="238.0" r="5" fill="#b3542c" fill-opacity="0.85"/>
+<text x="414.6" y="232.0" font-size="12">C10</text>
+<circle cx="493.4" cy="334.0" r="5" fill="#2c5f54" fill-opacity="0.85"/>
+<circle cx="515.1" cy="286.0" r="5" fill="#2c5f54" fill-opacity="0.85"/>
+<circle cx="602.0" cy="334.0" r="5" fill="#2c5f54" fill-opacity="0.85"/>
+<text x="610.0" y="328.0" font-size="12">C13</text>
+<circle cx="450.0" cy="366.0" r="5" fill="#2c5f54" fill-opacity="0.85"/>
+<circle cx="493.4" cy="414.0" r="5" fill="#b3542c" fill-opacity="0.85"/>
+<circle cx="428.3" cy="302.0" r="5" fill="#b3542c" fill-opacity="0.85"/>
+<circle cx="493.4" cy="414.0" r="5" fill="#b3542c" fill-opacity="0.85"/>
+<circle cx="536.9" cy="366.0" r="5" fill="#b3542c" fill-opacity="0.85"/>
+<circle cx="363.1" cy="398.0" r="5" fill="#2c5f54" fill-opacity="0.85"/>
+<circle cx="558.6" cy="398.0" r="5" fill="#b3542c" fill-opacity="0.85"/>
+<text x="566.6" y="392.0" font-size="12">C20</text>
+<circle cx="428.3" cy="350.0" r="5" fill="#2c5f54" fill-opacity="0.85"/>
+<circle cx="493.4" cy="366.0" r="5" fill="#b3542c" fill-opacity="0.85"/>
+<circle cx="558.6" cy="414.0" r="5" fill="#b3542c" fill-opacity="0.85"/>
+<circle cx="623.7" cy="334.0" r="5" fill="#2c5f54" fill-opacity="0.85"/>
+<text x="631.7" y="328.0" font-size="12">C24</text>
+<circle cx="363.1" cy="366.0" r="5" fill="#2c5f54" fill-opacity="0.85"/>
+<circle cx="515.1" cy="302.0" r="5" fill="#2c5f54" fill-opacity="0.85"/>
+<circle cx="493.4" cy="206.0" r="5" fill="#2c5f54" fill-opacity="0.85"/>
+<text x="501.4" y="200.0" font-size="12">C27</text>
+<circle cx="450.0" cy="334.0" r="5" fill="#b3542c" fill-opacity="0.85"/>
+<circle cx="471.7" cy="318.0" r="5" fill="#2c5f54" fill-opacity="0.85"/>
+<circle cx="471.7" cy="318.0" r="5" fill="#2c5f54" fill-opacity="0.85"/>
+<circle cx="276.3" cy="526.0" r="5" fill="#2c5f54" fill-opacity="0.85"/>
+<text x="284.3" y="520.0" font-size="12">C31</text>
+<circle cx="384.9" cy="398.0" r="5" fill="#2c5f54" fill-opacity="0.85"/>
+<circle cx="536.9" cy="270.0" r="5" fill="#2c5f54" fill-opacity="0.85"/>
+<circle cx="493.4" cy="350.0" r="5" fill="#b3542c" fill-opacity="0.85"/>
+<circle cx="558.6" cy="334.0" r="5" fill="#2c5f54" fill-opacity="0.85"/>
+<text x="566.6" y="328.0" font-size="12">C35</text>
+<circle cx="580.3" cy="270.0" r="5" fill="#2c5f54" fill-opacity="0.85"/>
+<text x="588.3" y="264.0" font-size="12">C36</text>
+<circle cx="406.6" cy="334.0" r="5" fill="#b3542c" fill-opacity="0.85"/>
+<circle cx="428.3" cy="382.0" r="5" fill="#2c5f54" fill-opacity="0.85"/>
+<circle cx="450.0" cy="366.0" r="5" fill="#2c5f54" fill-opacity="0.85"/>
+<circle cx="363.1" cy="366.0" r="5" fill="#2c5f54" fill-opacity="0.85"/>
+<text x="610" y="680" font-size="13">green = sign replicates, orange = sign flips</text>
+<text x="70" y="670" font-size="14">discovery order effect (B - A)</text>
+<text x="20" y="50" font-size="14">replication order effect</text>
+</svg>
