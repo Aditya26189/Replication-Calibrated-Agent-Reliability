@@ -145,10 +145,12 @@
   },
   "pooled_classification": {
     "n_per_order": 100,
+    "interval_type": "pointwise",
+    "z": 1.96,
     "counts": {
       "below": 15,
-      "unresolved": 14,
-      "above": 11
+      "unresolved": 9,
+      "above": 16
     },
     "above_integer_threshold": [
       "C02",
@@ -279,10 +281,10 @@
         "n": 100,
         "shortlist": 46,
         "instability": 0.46,
-        "instability_low": 0.0,
-        "instability_high": 0.4426468539352385,
+        "instability_low": 0.36560643853331865,
+        "instability_high": 0.5,
         "integer_threshold_above": true,
-        "classification": "unresolved"
+        "classification": "above"
       },
       {
         "candidateId": "C12",
@@ -369,10 +371,10 @@
         "n": 100,
         "shortlist": 50,
         "instability": 0.5,
-        "instability_low": 0.0,
-        "instability_high": 0.40382982859014716,
+        "instability_low": 0.40382982859014716,
+        "instability_high": 0.5,
         "integer_threshold_above": true,
-        "classification": "unresolved"
+        "classification": "above"
       },
       {
         "candidateId": "C21",
@@ -389,10 +391,10 @@
         "n": 100,
         "shortlist": 44,
         "instability": 0.44,
-        "instability_low": 0.0,
-        "instability_high": 0.462279277112563,
+        "instability_low": 0.34671865400968327,
+        "instability_high": 0.5,
         "integer_threshold_above": true,
-        "classification": "unresolved"
+        "classification": "above"
       },
       {
         "candidateId": "C23",
@@ -439,10 +441,10 @@
         "n": 100,
         "shortlist": 56,
         "instability": 0.44,
-        "instability_low": 0.0,
-        "instability_high": 0.4622792771125631,
+        "instability_low": 0.34671865400968327,
+        "instability_high": 0.5,
         "integer_threshold_above": true,
-        "classification": "unresolved"
+        "classification": "above"
       },
       {
         "candidateId": "C28",
@@ -479,10 +481,10 @@
         "n": 100,
         "shortlist": 58,
         "instability": 0.42,
-        "instability_low": 0.0,
-        "instability_high": 0.48206307998895276,
+        "instability_low": 0.327982249185113,
+        "instability_high": 0.5,
         "integer_threshold_above": true,
-        "classification": "unresolved"
+        "classification": "above"
       },
       {
         "candidateId": "C32",
@@ -574,7 +576,420 @@
         "integer_threshold_above": false,
         "classification": "below"
       }
-    ]
+    ],
+    "simultaneous": {
+      "adjustment": "Bonferroni",
+      "family_alpha": 0.05,
+      "family_size": 40,
+      "z": 3.227218425963163,
+      "counts": {
+        "unresolved": 16,
+        "above": 13,
+        "below": 11
+      },
+      "per_candidate": [
+        {
+          "candidateId": "C01",
+          "n": 100,
+          "shortlist": 88,
+          "instability": 0.12,
+          "instability_low": 0.04979869816956506,
+          "instability_high": 0.2618886437119039,
+          "integer_threshold_above": false,
+          "classification": "unresolved"
+        },
+        {
+          "candidateId": "C02",
+          "n": 100,
+          "shortlist": 21,
+          "instability": 0.21,
+          "instability_low": 0.10930417834954095,
+          "instability_high": 0.3654045825600011,
+          "integer_threshold_above": true,
+          "classification": "unresolved"
+        },
+        {
+          "candidateId": "C03",
+          "n": 100,
+          "shortlist": 67,
+          "instability": 0.33,
+          "instability_low": 0.20073395464366484,
+          "instability_high": 0.49133669830330806,
+          "integer_threshold_above": true,
+          "classification": "above"
+        },
+        {
+          "candidateId": "C04",
+          "n": 100,
+          "shortlist": 66,
+          "instability": 0.34,
+          "instability_low": 0.20882381984389464,
+          "instability_high": 0.5,
+          "integer_threshold_above": true,
+          "classification": "above"
+        },
+        {
+          "candidateId": "C05",
+          "n": 100,
+          "shortlist": 33,
+          "instability": 0.33,
+          "instability_low": 0.20073395464366484,
+          "instability_high": 0.4913366983033082,
+          "integer_threshold_above": true,
+          "classification": "above"
+        },
+        {
+          "candidateId": "C06",
+          "n": 100,
+          "shortlist": 87,
+          "instability": 0.13,
+          "instability_low": 0.055876348249962016,
+          "instability_high": 0.27392448463462604,
+          "integer_threshold_above": false,
+          "classification": "unresolved"
+        },
+        {
+          "candidateId": "C07",
+          "n": 100,
+          "shortlist": 88,
+          "instability": 0.12,
+          "instability_low": 0.04979869816956506,
+          "instability_high": 0.2618886437119039,
+          "integer_threshold_above": false,
+          "classification": "unresolved"
+        },
+        {
+          "candidateId": "C08",
+          "n": 100,
+          "shortlist": 70,
+          "instability": 0.3,
+          "instability_low": 0.17686425867976485,
+          "instability_high": 0.46086592125785053,
+          "integer_threshold_above": true,
+          "classification": "unresolved"
+        },
+        {
+          "candidateId": "C09",
+          "n": 100,
+          "shortlist": 67,
+          "instability": 0.33,
+          "instability_low": 0.20073395464366484,
+          "instability_high": 0.49133669830330806,
+          "integer_threshold_above": true,
+          "classification": "above"
+        },
+        {
+          "candidateId": "C10",
+          "n": 100,
+          "shortlist": 64,
+          "instability": 0.36,
+          "instability_low": 0.225195527718266,
+          "instability_high": 0.5,
+          "integer_threshold_above": true,
+          "classification": "above"
+        },
+        {
+          "candidateId": "C11",
+          "n": 100,
+          "shortlist": 46,
+          "instability": 0.46,
+          "instability_low": 0.310656469554214,
+          "instability_high": 0.5,
+          "integer_threshold_above": true,
+          "classification": "above"
+        },
+        {
+          "candidateId": "C12",
+          "n": 100,
+          "shortlist": 76,
+          "instability": 0.24,
+          "instability_low": 0.13108392268457636,
+          "instability_high": 0.3979653112343233,
+          "integer_threshold_above": true,
+          "classification": "unresolved"
+        },
+        {
+          "candidateId": "C13",
+          "n": 100,
+          "shortlist": 71,
+          "instability": 0.29,
+          "instability_low": 0.1690462024210977,
+          "instability_high": 0.45057048651339837,
+          "integer_threshold_above": true,
+          "classification": "unresolved"
+        },
+        {
+          "candidateId": "C14",
+          "n": 100,
+          "shortlist": 100,
+          "instability": 0.0,
+          "instability_low": 0.0,
+          "instability_high": 0.09432544984403801,
+          "integer_threshold_above": false,
+          "classification": "below"
+        },
+        {
+          "candidateId": "C15",
+          "n": 100,
+          "shortlist": 25,
+          "instability": 0.25,
+          "instability_low": 0.13851803471704108,
+          "instability_high": 0.40864469020497796,
+          "integer_threshold_above": true,
+          "classification": "unresolved"
+        },
+        {
+          "candidateId": "C16",
+          "n": 100,
+          "shortlist": 97,
+          "instability": 0.03,
+          "instability_low": 0.005701466766282803,
+          "instability_high": 0.14296445608711295,
+          "integer_threshold_above": false,
+          "classification": "below"
+        },
+        {
+          "candidateId": "C17",
+          "n": 100,
+          "shortlist": 23,
+          "instability": 0.23,
+          "instability_low": 0.12373461960409765,
+          "instability_high": 0.3872011233116828,
+          "integer_threshold_above": true,
+          "classification": "unresolved"
+        },
+        {
+          "candidateId": "C18",
+          "n": 100,
+          "shortlist": 95,
+          "instability": 0.05,
+          "instability_low": 0.013186372998438056,
+          "instability_high": 0.17170653186119633,
+          "integer_threshold_above": false,
+          "classification": "below"
+        },
+        {
+          "candidateId": "C19",
+          "n": 100,
+          "shortlist": 60,
+          "instability": 0.4,
+          "instability_low": 0.25867750902390296,
+          "instability_high": 0.5,
+          "integer_threshold_above": true,
+          "classification": "above"
+        },
+        {
+          "candidateId": "C20",
+          "n": 100,
+          "shortlist": 50,
+          "instability": 0.5,
+          "instability_low": 0.3464377570461752,
+          "instability_high": 0.5,
+          "integer_threshold_above": true,
+          "classification": "above"
+        },
+        {
+          "candidateId": "C21",
+          "n": 100,
+          "shortlist": 1,
+          "instability": 0.01,
+          "instability_low": 0.0008113356445406741,
+          "instability_high": 0.11162760520261658,
+          "integer_threshold_above": false,
+          "classification": "below"
+        },
+        {
+          "candidateId": "C22",
+          "n": 100,
+          "shortlist": 44,
+          "instability": 0.44,
+          "instability_low": 0.29310192774586924,
+          "instability_high": 0.5,
+          "integer_threshold_above": true,
+          "classification": "above"
+        },
+        {
+          "candidateId": "C23",
+          "n": 100,
+          "shortlist": 39,
+          "instability": 0.39,
+          "instability_low": 0.25021694448985743,
+          "instability_high": 0.5,
+          "integer_threshold_above": true,
+          "classification": "above"
+        },
+        {
+          "candidateId": "C24",
+          "n": 100,
+          "shortlist": 73,
+          "instability": 0.27,
+          "instability_low": 0.15362888071526526,
+          "instability_high": 0.42976082621299216,
+          "integer_threshold_above": true,
+          "classification": "unresolved"
+        },
+        {
+          "candidateId": "C25",
+          "n": 100,
+          "shortlist": 18,
+          "instability": 0.18,
+          "instability_low": 0.08839120924951155,
+          "instability_high": 0.3319770786506728,
+          "integer_threshold_above": false,
+          "classification": "unresolved"
+        },
+        {
+          "candidateId": "C26",
+          "n": 100,
+          "shortlist": 11,
+          "instability": 0.11,
+          "instability_low": 0.04389018388241449,
+          "instability_high": 0.24968366699593514,
+          "integer_threshold_above": false,
+          "classification": "unresolved"
+        },
+        {
+          "candidateId": "C27",
+          "n": 100,
+          "shortlist": 56,
+          "instability": 0.44,
+          "instability_low": 0.2931019277458693,
+          "instability_high": 0.5,
+          "integer_threshold_above": true,
+          "classification": "above"
+        },
+        {
+          "candidateId": "C28",
+          "n": 100,
+          "shortlist": 98,
+          "instability": 0.02,
+          "instability_low": 0.002836528662605642,
+          "instability_high": 0.127715903187671,
+          "integer_threshold_above": false,
+          "classification": "below"
+        },
+        {
+          "candidateId": "C29",
+          "n": 100,
+          "shortlist": 90,
+          "instability": 0.1,
+          "instability_low": 0.03816684851440377,
+          "instability_high": 0.23729351136082655,
+          "integer_threshold_above": false,
+          "classification": "unresolved"
+        },
+        {
+          "candidateId": "C30",
+          "n": 100,
+          "shortlist": 4,
+          "instability": 0.04,
+          "instability_low": 0.0091956105234145,
+          "instability_high": 0.1575838033331005,
+          "integer_threshold_above": false,
+          "classification": "below"
+        },
+        {
+          "candidateId": "C31",
+          "n": 100,
+          "shortlist": 58,
+          "instability": 0.42,
+          "instability_low": 0.2757744238819233,
+          "instability_high": 0.5,
+          "integer_threshold_above": true,
+          "classification": "above"
+        },
+        {
+          "candidateId": "C32",
+          "n": 100,
+          "shortlist": 33,
+          "instability": 0.33,
+          "instability_low": 0.20073395464366484,
+          "instability_high": 0.4913366983033082,
+          "integer_threshold_above": true,
+          "classification": "above"
+        },
+        {
+          "candidateId": "C33",
+          "n": 100,
+          "shortlist": 5,
+          "instability": 0.05,
+          "instability_low": 0.013186372998437959,
+          "instability_high": 0.17170653186119628,
+          "integer_threshold_above": false,
+          "classification": "below"
+        },
+        {
+          "candidateId": "C34",
+          "n": 100,
+          "shortlist": 98,
+          "instability": 0.02,
+          "instability_low": 0.002836528662605642,
+          "instability_high": 0.127715903187671,
+          "integer_threshold_above": false,
+          "classification": "below"
+        },
+        {
+          "candidateId": "C35",
+          "n": 100,
+          "shortlist": 70,
+          "instability": 0.3,
+          "instability_low": 0.17686425867976485,
+          "instability_high": 0.46086592125785053,
+          "integer_threshold_above": true,
+          "classification": "unresolved"
+        },
+        {
+          "candidateId": "C36",
+          "n": 100,
+          "shortlist": 18,
+          "instability": 0.18,
+          "instability_low": 0.08839120924951155,
+          "instability_high": 0.3319770786506728,
+          "integer_threshold_above": false,
+          "classification": "unresolved"
+        },
+        {
+          "candidateId": "C37",
+          "n": 100,
+          "shortlist": 6,
+          "instability": 0.06,
+          "instability_low": 0.017583767465394806,
+          "instability_high": 0.18542262839735865,
+          "integer_threshold_above": false,
+          "classification": "below"
+        },
+        {
+          "candidateId": "C38",
+          "n": 100,
+          "shortlist": 3,
+          "instability": 0.03,
+          "instability_low": 0.005701466766282776,
+          "instability_high": 0.14296445608711297,
+          "integer_threshold_above": false,
+          "classification": "below"
+        },
+        {
+          "candidateId": "C39",
+          "n": 100,
+          "shortlist": 16,
+          "instability": 0.16,
+          "instability_low": 0.0749985929177589,
+          "instability_high": 0.30914271297618695,
+          "integer_threshold_above": false,
+          "classification": "unresolved"
+        },
+        {
+          "candidateId": "C40",
+          "n": 100,
+          "shortlist": 98,
+          "instability": 0.02,
+          "instability_low": 0.002836528662605642,
+          "instability_high": 0.127715903187671,
+          "integer_threshold_above": false,
+          "classification": "below"
+        }
+      ]
+    }
   },
   "matched_compute": [
     {

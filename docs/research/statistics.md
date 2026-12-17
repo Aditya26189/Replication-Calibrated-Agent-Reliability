@@ -23,13 +23,13 @@ half   = z * sqrt(p̂(1-p̂)/n + z²/(4n²)) / (1 + z²/n)
 [p_low, p_high] = center ± half
 ```
 
-The interval is mapped to the instability scale (`1 − p_high` to `1 − p_low`). With a Bonferroni adjustment across 40 candidates (`z = z_{1−α/80}`), each candidate is:
+The shortlist-probability interval is mapped through `g(p) = min(p, 1 − p)`. Its lower bound is the smaller mapped endpoint. Its upper bound is 0.5 if the interval contains 0.5, otherwise the larger mapped endpoint. With a Bonferroni adjustment across 40 candidates (`z = z_{1−α/80}`), each candidate is:
 
 - **above** if the lower instability bound > 0.20,
 - **below** if the upper bound < 0.20,
 - **unresolved** otherwise.
 
-The interval is asymptotic; with `n = 50` or `100` cells it is wide, which is why many candidates are unresolved. Pooled classification counts (100 runs per order): 11 above, 14 unresolved, 15 below.
+The interval is asymptotic; with `n = 50` or `100` cells it is wide, which is why many candidates are unresolved. Pooled counts (100 runs per order) are 13 above, 16 unresolved and 11 below with the simultaneous adjustment, versus 16 above, 9 unresolved and 15 below pointwise. The CSV and JSON label the two variants separately.
 
 ## 3. Order effect
 

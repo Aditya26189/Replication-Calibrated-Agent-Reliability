@@ -21,7 +21,7 @@ All numbers below are traceable to a file in `submission/` or `submission-one/`.
 | Flagged-list overlap (Jaccard) | — | 0.87 vs discovery | 0.91 vs discovery |
 | Wilson classification (above / unresolved / below) | 14 / 15 / 11 | 12 / 16 / 12 | 11 / 14 / 15 |
 
-The extreme group is stable and small (mean Order-A instability 0.055; maximum raw 0.06 in discovery, 0.08 in wave 2). Unstable candidates replicate across independent requests. With `n = 50` per cell, simultaneous Wilson intervals leave many candidates unresolved; pooling to `n = 100` per order resolves 11 as above and 15 as below, leaving 14 unresolved.
+The extreme group is stable and small (mean Order-A instability 0.055; maximum raw 0.06 in discovery, 0.08 in wave 2). Unstable candidates replicate across independent requests. With `n = 50` per cell, simultaneous Wilson intervals leave many candidates unresolved; pooling to `n = 100` per order gives 13 above, 16 unresolved and 11 below with the simultaneous adjustment. The pooled pointwise counts are 16 above, 9 unresolved and 15 below.
 
 ## 3. Order effects (confirmatory)
 

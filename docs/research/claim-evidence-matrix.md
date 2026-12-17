@@ -15,7 +15,7 @@ This page summarizes the matrix entries and their current status.
 | Mean absolute order effect | 0.0585 / 0.0500 / 0.0428 | same | Exploratory summary |
 | Majority reversals | 2 / 0 / 1 | same | Confirmatory; none replicated |
 | Replicated representation sensitivity | C31: −0.16 / −0.22 | same | Replicated single-case |
-| Wilson classification (simultaneous) | discovery 14/15/11; wave 2 12/16/12; pooled 11/14/15 | `replication_analysis.csv` | Confirmatory classification |
+| Wilson classification (above / unresolved / below) | simultaneous: discovery 14/15/11, wave 2 12/16/12, pooled 13/16/11; pooled pointwise: 16/9/15 | `replication_analysis.csv` (pooled) | Pooled classification is supplementary |
 | Guardrail coverage/reliability | 6 policies, see `guardrail_validation.csv` | `submission-one/guardrail_validation.csv` | Retrospective (offline) |
 | k-of-4 gate contradictions | 0 / 17 automated pairs; 48/48 agreement | same | Retrospective |
 | Zero-event upper bound | 0.162 | `v3_results.json → zero_event_bound` | Modeled; independence caveat |

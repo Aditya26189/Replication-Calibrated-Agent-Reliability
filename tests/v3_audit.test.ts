@@ -1,3 +1,4 @@
+import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 
 function cohortOuterMean(qs: [number, number, number][]) {
@@ -32,21 +33,24 @@ describe("V3 audit regressions", () => {
     expect(pooled - cross).toBeCloseTo(0.5 * meanSqDiff, 12);
   });
 
-  it("instability interval maps the shortlist interval correctly", () => {
-    const g = (p: number) => Math.min(p, 1 - p);
-    // interval covering 0.5 => instability lower bound 0, upper bound at the nearer tail
-    const lo = 0.4;
-    const hi = 0.6;
-    const lower = lo <= 0.5 && 0.5 <= hi ? 0 : Math.min(g(lo), g(hi));
-    const upper = Math.max(g(lo), g(hi));
-    expect(lower).toBe(0);
-    expect(upper).toBeCloseTo(0.4, 12);
-    // interval entirely below 0.5 => instability bounds map directly
-    const lo2 = 0.05;
-    const hi2 = 0.13;
-    const lower2 = lo2 <= 0.5 && 0.5 <= hi2 ? 0 : Math.min(g(lo2), g(hi2));
-    const upper2 = Math.max(g(lo2), g(hi2));
-    expect(lower2).toBeCloseTo(0.05, 12);
-    expect(upper2).toBeCloseTo(0.13, 12);
+  it("exports coherent pointwise and simultaneous Wilson intervals", () => {
+    const results = JSON.parse(readFileSync(
+      new URL("../submission-one/v3_results.json", import.meta.url), "utf8"
+    )).pooled_classification;
+    expect(results.counts).toEqual({ above: 16, unresolved: 9, below: 15 });
+    expect(results.simultaneous.counts).toEqual({ above: 13, unresolved: 16, below: 11 });
+    expect(results.above_integer_threshold).toHaveLength(21);
+    for (const group of [results, results.simultaneous]) {
+      expect(group.per_candidate).toHaveLength(40);
+      for (const row of group.per_candidate) {
+        expect(row.instability_low).toBeLessThanOrEqual(row.instability + 1e-12);
+        expect(row.instability_high + 1e-12).toBeGreaterThanOrEqual(row.instability);
+      }
+      const c20 = group.per_candidate.find((row: { candidateId: string }) => row.candidateId === "C20");
+      expect(c20.instability).toBe(0.5);
+      expect(c20.instability_high).toBe(0.5);
+    }
+    expect(results.per_candidate.find((row: { candidateId: string }) => row.candidateId === "C20")
+      .instability_low).toBeCloseTo(0.4038298, 6);
   });
 });

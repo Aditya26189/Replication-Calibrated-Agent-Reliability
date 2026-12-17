@@ -52,7 +52,7 @@ The discovery snapshot was frozen (`sha256 ac82f3999530a4d5…`) before wave 2 w
 
 ### Unstable decisions are real and replicate
 
-Mean Order-A instability was **0.2145** in discovery (21/40 candidates flagged), **0.2120** in replication (22/40), and **0.2147** pooled (21/40). Flagged lists overlap heavily (Jaccard 0.87 discovery↔replication). With 50 runs per cell the simultaneous Wilson intervals classify discovery as 14 above, 11 below and 15 unresolved; replication as 12/12/16. Pooled over 100 runs per order, 11 are supported above 0.20, 15 below, and 14 unresolved.
+Mean Order-A instability was **0.2145** in discovery (21/40 candidates flagged), **0.2120** in replication (22/40), and **0.2147** pooled (21/40). Flagged lists overlap heavily (Jaccard 0.87 discovery↔replication). With 50 runs per cell the simultaneous Wilson intervals classify discovery as 14 above, 11 below and 15 unresolved; replication as 12/12/16. Pooled over 100 runs per order, the Bonferroni-adjusted intervals classify 13 above 0.20, 16 unresolved, and 11 below. The descriptive pointwise counts are 16 above, 9 unresolved, and 15 below.
 
 ### Field order has a small mean effect, large for a few candidates
 

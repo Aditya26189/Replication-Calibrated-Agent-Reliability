@@ -35,6 +35,7 @@ import random
 import sys
 from collections import Counter, defaultdict
 from pathlib import Path
+from statistics import NormalDist
 
 sys.path.insert(0, str(Path(__file__).parent))
 import analysis as A  # noqa: E402
@@ -305,7 +306,7 @@ def cross_wave_effects(disc_per, rep_per):
 
 # ---------- pooled classification (100 runs per order) ----------
 
-def pooled_classification(discovery, replication):
+def pooled_classification(discovery, replication, z=1.96):
     pooled = discovery + replication
     out = []
     for cid in sorted({r["candidateId"] for r in pooled}):
@@ -314,14 +315,9 @@ def pooled_classification(discovery, replication):
             continue
         minority = min(k, n - k)
         inst = minority / n
-        lo, hi = A.wilson_interval(k, n, 1.96)
-        # instability g(p)=min(p,1-p) mapped over p in [lo,hi]
-        g = lambda p: min(p, 1 - p)
-        if lo <= 0.5 <= hi:
-            inst_lo = 0.0
-        else:
-            inst_lo = min(g(lo), g(hi))
-        inst_hi = max(g(lo), g(hi))
+        lo, hi = A.wilson_interval(k, n, z)
+        bounds = A.instability_bounds_from_probability(lo, hi)
+        inst_lo, inst_hi = bounds["lower"], bounds["upper"]
         # exact integer threshold: 5*minority >= n
         above = 5 * minority >= n
         # Wilson-based classification of the instability interval vs 0.20
@@ -767,6 +763,11 @@ def main():
     pooled_cls = pooled_classification(discovery, replication)
     pooled_above = [c["candidateId"] for c in pooled_cls if c["integer_threshold_above"]]
     cls_counts = Counter(c["classification"] for c in pooled_cls)
+    family_size = len(pooled_cls)
+    simultaneous_z = NormalDist().inv_cdf(1 - 0.05 / (2 * family_size)) if family_size else None
+    pooled_sim = pooled_classification(discovery, replication, simultaneous_z) if family_size else []
+    sim_counts = Counter(c["classification"] for c in pooled_sim)
+    sim_by_candidate = {c["candidateId"]: c for c in pooled_sim}
 
     # 4. policies
     disc_groups = groups_of(discovery)
@@ -816,9 +817,19 @@ def main():
         "cross_wave_effects": {k: v for k, v in effects.items() if k != "rows"},
         "pooled_classification": {
             "n_per_order": 100,
+            "interval_type": "pointwise",
+            "z": 1.96,
             "counts": dict(cls_counts),
             "above_integer_threshold": pooled_above,
             "per_candidate": pooled_cls,
+            "simultaneous": {
+                "adjustment": "Bonferroni",
+                "family_alpha": 0.05,
+                "family_size": family_size,
+                "z": simultaneous_z,
+                "counts": dict(sim_counts),
+                "per_candidate": pooled_sim,
+            },
         },
         "matched_compute": policies,
         "matched_coverage": coverage_policies,
@@ -860,10 +871,14 @@ def main():
     A.write_csv(
         out_dir / "replication_analysis.csv",
         ["candidate_id", "n_order_a_pooled", "shortlist_pooled", "instability_pooled",
-         "instability_wilson_low", "instability_wilson_high", "integer_threshold_above", "wilson_classification"],
+         "instability_wilson_low", "instability_wilson_high", "integer_threshold_above", "wilson_classification",
+         "instability_wilson_bonferroni_low", "instability_wilson_bonferroni_high", "wilson_bonferroni_classification"],
         [[c["candidateId"], c["n"], c["shortlist"], A.fmt_num(c["instability"]),
           A.fmt_num(c["instability_low"]), A.fmt_num(c["instability_high"]),
-          "yes" if c["integer_threshold_above"] else "no", c["classification"]] for c in pooled_cls],
+          "yes" if c["integer_threshold_above"] else "no", c["classification"],
+          A.fmt_num(sim_by_candidate[c["candidateId"]]["instability_low"]),
+          A.fmt_num(sim_by_candidate[c["candidateId"]]["instability_high"]),
+          sim_by_candidate[c["candidateId"]]["classification"]] for c in pooled_cls],
     )
 
     # policy_comparison.csv (matched compute + matched coverage)
@@ -974,7 +989,7 @@ def main():
         "",
         "1. Waves: discovery = wave 1; replication = wave 2 (disjoint requests).",
         "2. Instability = minority-decision share; threshold 0.20 evaluated exactly as 5*minority >= n.",
-        "3. Wilson 95% intervals (z=1.96) for proportions; Bonferroni not applied to the pooled per-candidate table (descriptive).",
+        "3. The pooled table reports descriptive pointwise Wilson 95% intervals (z=1.96) and, separately, Bonferroni-adjusted Wilson intervals at family alpha 0.05 across eligible candidates. Both map the entire shortlist-probability interval through min(p, 1-p); its upper endpoint is 0.5 when the interval contains 0.5. Coverage is nominal and relies on binomial assumptions.",
         "4. Cross-wave squared-effect estimator assumes independent waves and a stable candidate-level expected order effect; within-wave dependence is allowed.",
         "5. Policy comparisons are retrospective: the 4-of-5 gate was chosen after wave 2 was inspected in V2. The discovery-half replicate structure does not create a confirmatory holdout.",
         "6. Reference = wave-2 pooled modal decision; ties excluded; 'uncertain' = tie or majority-share Wilson interval covering 0.5.",
@@ -1028,7 +1043,8 @@ def main():
           "| identity check:", f"{effects['identity_check']:.2e}")
     print("  largest contributor:", effects["largest_contributor"], "| LOO theta_cross:", f"{effects['theta_cross_loo']:.6f}")
     print("  pearson/spearman/sign:", effects["pearson"], effects["spearman"], effects["sign_agreement"])
-    print("  pooled classification:", dict(cls_counts), "| above:", len(pooled_above))
+    print("  pooled classification (pointwise):", dict(cls_counts), "| at or above exact threshold:", len(pooled_above))
+    print("  pooled classification (Bonferroni):", dict(sim_counts))
     print("  gate:", "coverage", f"{gate['coverage']:.3f}", "ref agreement", gate["reference_agreement"],
           f"({gate['reference_evaluable']} evaluable)", "both-auto", n_zero,
           "| zero-event 95% upper bound:", zero_bound)
